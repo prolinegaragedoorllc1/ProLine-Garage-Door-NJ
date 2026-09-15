@@ -51,7 +51,7 @@ function getHeroContent(city) {
   if (service && SERVICE_HERO_MAP[service]) {
     return { h1: `${SERVICE_HERO_MAP[service].h1} ${loc}`, subtitle: SERVICE_HERO_MAP[service].subtitle };
   }
-  return { h1: `Garage Door Repair ${loc}`, subtitle: '24/7 Emergency Garage Door Service' };
+  return { h1: `Garage Door Repair ${loc}`, subtitle: 'Same Day & 24/7 Emergency Garage Door Service' };
 }
 
 
