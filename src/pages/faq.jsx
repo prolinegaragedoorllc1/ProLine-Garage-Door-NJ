@@ -16,7 +16,7 @@ const faqs = [
       },
       {
         q: 'How do I know if my garage door is safe to operate?',
-        a: 'Perform a visual check: look for frayed cables, rust on springs, bent tracks, or a door that doesn\'t sit level when closed. If you notice any of these, stop using the door and call a technician. We offer free on-site safety inspections.',
+        a: 'Perform a visual check: look for frayed cables, rust on springs, bent tracks, or a door that doesn\'t sit level when closed. If you notice any of these, stop using the door and call a technician. We offer same-day on-site safety inspections.',
       },
       {
         q: 'How often should I have my garage door professionally inspected?',
@@ -84,7 +84,7 @@ const faqs = [
     questions: [
       {
         q: 'How much does garage door spring replacement cost in New Jersey?',
-        a: 'Spring replacement typically costs between $150–$350 depending on the type of spring (torsion vs. extension) and whether you need one or both replaced. We provide upfront pricing after a free on-site assessment — no hidden fees.',
+        a: 'Spring replacement typically costs between $150–$350 depending on the type of spring (torsion vs. extension) and whether you need one or both replaced. We provide upfront pricing after an on-site assessment — no hidden fees.',
       },
       {
         q: 'How long does a typical garage door repair take?',
@@ -95,8 +95,8 @@ const faqs = [
         a: 'If your door is structurally sound and less than 15 years old, repair is almost always the better value. If the panels are cracked, the door is heavily rusted, or multiple systems are failing simultaneously, replacement may be more cost-effective. We\'ll give you an honest recommendation after inspection.',
       },
       {
-        q: 'Do you charge for the initial inspection?',
-        a: 'No. We offer a free on-site inspection and assessment. You\'ll receive a clear written estimate before any work begins.',
+        q: 'How does pricing work?',
+        a: 'We confirm your price upfront before any work begins, and there are no hidden fees. You approve everything before we start.',
       },
     ],
   },

@@ -59,10 +59,10 @@ export default function WhyBestSection() {
             {/* CTA */}
             <a
               href="tel:+12015033118"
-              aria-label="Call ProLine Garage Door for a free estimate"
+              aria-label="Call ProLine Garage Door for same-day service"
               className="inline-flex items-center gap-3 bg-yellow-500 hover:bg-yellow-400 text-white font-bold text-lg px-10 py-4 rounded-xl transition-colors shadow-lg"
             >
-              Call Now — Free Estimate
+              Call Now — Same-Day Repair
             </a>
           </div>
 

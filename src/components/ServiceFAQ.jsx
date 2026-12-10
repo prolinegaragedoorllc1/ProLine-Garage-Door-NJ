@@ -108,7 +108,7 @@ export default function ServiceFAQ({ serviceType }) {
       },
       {
         question: "Do you charge extra for emergency service?",
-        answer: "Emergency service rates may vary depending on time and day. We'll always quote pricing upfront before starting work."
+        answer: "Emergency service rates may vary depending on time and day. We'll always confirm pricing upfront before starting work."
       },
       {
         question: "How fast can you arrive?",

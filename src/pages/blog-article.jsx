@@ -121,7 +121,7 @@ const articleContent = {
         content: 'A new garage door has one of the highest ROI of any home improvement project — averaging 90–100% return at resale. It also improves curb appeal and can reduce energy costs if your current door is uninsulated.',
       },
     ],
-    tip: 'Pro Tip: We offer free on-site assessments. We\'ll give you an honest recommendation — we only suggest replacement when it genuinely makes more financial sense for you.',
+    tip: 'Pro Tip: We offer same-day on-site assessments. We\'ll give you an honest recommendation — we only suggest replacement when it genuinely makes more financial sense for you.',
   },
   'garage-door-opener-repair-guide': {
     intro: 'Garage door opener issues are frustrating but often solvable without a service call. Walk through these troubleshooting steps before calling a technician — you might save yourself the trip.',

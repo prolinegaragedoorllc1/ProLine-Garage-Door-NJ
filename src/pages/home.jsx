@@ -230,13 +230,13 @@ export default function Home() {
             </div>
 
             {/* CTA Phone - Desktop only */}
-            <a href="tel:+12015033118" aria-label="Call ProLine Garage Door for a free on-site inspection" className="hidden md:flex flex-shrink-0">
+            <a href="tel:+12015033118" aria-label="Call ProLine Garage Door for same-day service" className="hidden md:flex flex-shrink-0">
               <div className="bg-yellow-500 hover:bg-yellow-400 transition-colors rounded-xl px-8 py-4 flex items-center gap-4 cursor-pointer">
                 <div className="bg-white/20 rounded-lg p-2.5">
                   <Phone className="w-7 h-7 text-white" aria-hidden="true" />
                 </div>
                 <div className="flex flex-col leading-tight">
-                  <span className="text-white text-sm font-semibold">Free On-Site Inspection</span>
+                  <span className="text-white text-sm font-semibold">Same-Day Service</span>
                   <span className="text-white font-bold text-2xl md:text-3xl" dir="ltr">(201) 503-3118</span>
                 </div>
               </div>
@@ -248,13 +248,13 @@ export default function Home() {
       {/* Mobile Sticky Call Button - Bottom */}
       <a
         href="tel:+12015033118"
-        aria-label="Call ProLine Garage Door for a free inspection"
+        aria-label="Call ProLine Garage Door for fast dispatch"
         className="lg:hidden fixed bottom-0 left-0 right-0 z-50 bg-yellow-500 flex items-center justify-center gap-4 py-4 shadow-2xl">
         <div className="bg-white/20 rounded-full p-2">
           <Phone className="w-6 h-6 text-white" aria-hidden="true" />
         </div>
         <div className="flex flex-col leading-tight">
-          <span className="text-white text-sm font-semibold">Call Now - Free Inspection</span>
+          <span className="text-white text-sm font-semibold">Call Now — Fast Dispatch</span>
           <span className="text-white font-bold text-2xl" dir="ltr">(201) 503-3118</span>
         </div>
       </a>
@@ -332,7 +332,7 @@ export default function Home() {
       {/* Lead Form - Mobile only, right after hero */}
       <section id="contact-form-mobile" className="md:hidden bg-blue-800 py-10">
         <div className="container mx-auto px-4">
-          <h2 className="text-2xl font-bold text-white text-center mb-2">Get a Free Quote</h2>
+          <h2 className="text-2xl font-bold text-white text-center mb-2">Request Immediate Service</h2>
           <p className="text-blue-200 text-center mb-6 text-sm">No obligation. Most calls returned within minutes.</p>
           {formSent ?
           <div className="max-w-2xl mx-auto text-center py-6">
@@ -529,7 +529,7 @@ export default function Home() {
         <div className="container mx-auto px-4 text-center">
           <h2 className="text-4xl md:text-5xl font-bold mb-6">Ready to Fix Your Garage Door?</h2>
           <p className="text-xl mb-10 text-blue-200 max-w-2xl mx-auto">
-            Call or email to schedule your free on-site assessment
+            Call or email now for fast, reliable garage door repair
           </p>
           <div className="flex gap-4 flex-col sm:flex-row justify-center items-center">
             <a href="tel:+12015033118" aria-label="Call ProLine Garage Door at (201) 503-3118" className="inline-flex items-center gap-3 bg-yellow-500 hover:bg-yellow-400 text-white font-bold text-xl px-12 py-5 rounded-xl transition-colors">

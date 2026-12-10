@@ -93,7 +93,7 @@ export default function TermsOfService() {
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">3. Estimates and Pricing</h2>
                   <ul className="list-disc ml-6 space-y-3">
                     <li>
-                      <strong>Free Estimates:</strong> We provide free, no-obligation estimates for all services.
+                      <strong>Estimates:</strong> We provide written, no-obligation estimates for all services before any work begins.
                     </li>
                     <li>
                       <strong>On-Site Assessment:</strong> Final pricing is determined after an on-site assessment by our technician.

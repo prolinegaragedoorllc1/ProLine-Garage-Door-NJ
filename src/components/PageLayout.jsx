@@ -103,13 +103,13 @@ export default function PageLayout({ children }) {
             </div>
 
             {/* CTA Phone - Desktop only */}
-            <a href="tel:+12015033118" aria-label="Call ProLine Garage Door for a free on-site inspection" className="hidden md:flex flex-shrink-0">
+            <a href="tel:+12015033118" aria-label="Call ProLine Garage Door for same-day service" className="hidden md:flex flex-shrink-0">
               <div className="bg-yellow-500 hover:bg-yellow-400 transition-colors rounded-xl px-8 py-4 flex items-center gap-4 cursor-pointer">
                 <div className="bg-white/20 rounded-lg p-2.5">
                   <Phone className="w-7 h-7 text-white" aria-hidden="true" />
                 </div>
                 <div className="flex flex-col leading-tight">
-                  <span className="text-white text-sm font-semibold">Free On-Site Inspection</span>
+                  <span className="text-white text-sm font-semibold">Same-Day Service</span>
                   <span className="text-white font-bold text-2xl md:text-3xl" dir="ltr">(201) 503-3118</span>
                 </div>
               </div>
@@ -121,13 +121,13 @@ export default function PageLayout({ children }) {
       {/* Mobile Sticky Call Button - Bottom */}
       <a
         href="tel:+12015033118"
-        aria-label="Call ProLine Garage Door for a free on-site inspection"
+        aria-label="Call ProLine Garage Door for fast dispatch"
         className="lg:hidden fixed bottom-0 left-0 right-0 z-50 bg-yellow-500 flex items-center justify-center gap-4 py-4 shadow-2xl">
         <div className="bg-white/20 rounded-full p-2">
           <Phone className="w-6 h-6 text-white" aria-hidden="true" />
         </div>
         <div className="flex flex-col leading-tight">
-          <span className="text-white text-sm font-semibold">Free On-Site Inspection</span>
+          <span className="text-white text-sm font-semibold">Same-Day Service</span>
           <span className="text-white font-bold text-2xl" dir="ltr">(201) 503-3118</span>
         </div>
       </a>

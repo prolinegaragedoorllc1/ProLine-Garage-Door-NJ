@@ -120,7 +120,7 @@ export default function About() {
                   href="tel:+12015033118"
                   className="mt-4 flex items-center justify-center gap-2 bg-yellow-500 hover:bg-yellow-400 text-white font-bold py-3 rounded-xl transition-colors"
                 >
-                  <Phone className="w-5 h-5" /> Call for Free Estimate
+                  <Phone className="w-5 h-5" /> Call for Same-Day Service
                 </a>
               </div>
             </div>

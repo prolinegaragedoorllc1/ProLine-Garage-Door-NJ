@@ -32,7 +32,7 @@ const faqs = [
 const heroFeatures = [
 'Panel matching for all major brands',
 'No need to replace the full door',
-'Free on-site damage assessment',
+'Same-day on-site damage assessment',
 'Steel, insulated & wood-look panels',
 'Licensed & insured technicians',
 'Insurance claim documentation provided',
@@ -62,7 +62,7 @@ export default function PanelReplacement() {
                 We assess the damage on-site, find the closest match, and handle the full installation. Homeowner's insurance often covers vehicle impact damage — we provide the documentation.
               </p>
               <a href="tel:+12015033118" className="inline-flex items-center gap-2 bg-blue-700 hover:bg-blue-800 text-white font-bold px-6 py-3 rounded-xl transition-colors text-base">
-                📞 Call for a Free Assessment
+                📞 Call for Same-Day Service
               </a>
             </div>
             <div className="rounded-2xl overflow-hidden shadow-xl">
@@ -136,7 +136,7 @@ export default function PanelReplacement() {
 
           <div className="bg-blue-800 rounded-2xl p-8 text-white text-center">
             <Clock className="w-8 h-8 text-yellow-400 mx-auto mb-3" />
-            <h3 className="text-2xl font-bold mb-2">Free Assessment — No Obligation</h3>
+            <h3 className="text-2xl font-bold mb-2">Same-Day Assessment — No Obligation</h3>
             <p className="text-blue-200 mb-6">We'll come out, assess the damage, and give you an honest recommendation — whether that's a panel replacement or something else entirely.</p>
             <a href="tel:+12015033118" className="inline-flex items-center gap-3 bg-yellow-500 hover:bg-yellow-400 text-white font-bold text-lg px-10 py-4 rounded-xl transition-colors">
               <Phone className="w-5 h-5" /> (201) 503-3118

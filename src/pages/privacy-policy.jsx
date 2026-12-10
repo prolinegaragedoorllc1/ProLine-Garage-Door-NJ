@@ -55,7 +55,7 @@ export default function PrivacyPolicy() {
                   <h3 className="text-xl font-semibold text-slate-900 mb-3 mt-4">Personal Information</h3>
                   <p className="mb-3">We may collect personally identifiable information that you voluntarily provide to us when you:</p>
                   <ul className="list-disc ml-6 space-y-2">
-                    <li>Request a quote or service</li>
+                    <li>Request service</li>
                     <li>Contact us via phone, email, or contact forms</li>
                     <li>Subscribe to our newsletter or updates</li>
                     <li>Interact with our website or social media pages</li>

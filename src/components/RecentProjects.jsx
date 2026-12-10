@@ -91,7 +91,7 @@ export default function RecentProjects() {
                   className="flex items-center gap-2 bg-yellow-500 hover:bg-yellow-400 text-white font-bold px-6 py-3 rounded-xl transition-colors text-base"
                 >
                   <Phone className="w-4 h-4" />
-                  Get a Free Quote
+                  Request Immediate Service
                 </a>
               </div>
             </div>
