@@ -14,36 +14,35 @@ const NAV_LINKS = [
 
 export default function HomeHeader() {
   return (
-    <header id="home-sticky-top" className="sticky top-0 z-50 border-b border-slate-200 bg-white/95 backdrop-blur">
+    <header id="home-sticky-top" className="sticky top-0 z-50 bg-white">
       <div className="container mx-auto px-4">
-        <div className="flex items-center justify-between gap-2 py-2 sm:py-2.5">
-          <button type="button" onClick={scrollToTop} className="flex-shrink-0" aria-label="ProLine Garage Door, back to top">
+        <div className="grid grid-cols-3 items-center gap-2 py-2 sm:py-2.5">
+          <button type="button" onClick={scrollToTop} className="justify-self-start" aria-label="ProLine Garage Door, back to top">
             <img
               src={LOGO}
               alt="ProLine Garage Door LLC"
               width="200"
               height="80"
               fetchpriority="high"
-              className="h-10 w-auto sm:h-12" />
+              className="h-9 w-auto sm:h-11" />
           </button>
 
-          <div className="flex items-center gap-2 sm:gap-3">
-            <span className="inline-flex items-center gap-1.5 rounded-full border border-blue-100 bg-blue-50 px-2.5 py-1 text-[11px] font-bold text-blue-900 sm:text-xs">
-              <Clock className="h-3.5 w-3.5" aria-hidden="true" />
-              24/7
-            </span>
-            <a
-              href={`tel:${PHONE}`}
-              aria-label="Call ProLine Garage Door now"
-              className="inline-flex items-center gap-2 rounded-xl bg-yellow-500 px-3.5 py-2.5 text-sm font-bold text-white shadow-sm transition-colors hover:bg-yellow-400 sm:px-5 sm:text-base">
-              <Phone className="h-4 w-4 sm:h-5 sm:w-5" aria-hidden="true" />
-              Call Now
-            </a>
-          </div>
+          <span className="inline-flex items-center gap-1.5 justify-self-center rounded-full border-2 border-yellow-500 px-2.5 py-1 text-[11px] font-bold text-blue-900 sm:text-xs">
+            <Clock className="h-3.5 w-3.5 text-yellow-500" aria-hidden="true" />
+            24/7
+          </span>
+
+          <a
+            href={`tel:${PHONE}`}
+            aria-label="Call ProLine Garage Door now"
+            className="inline-flex items-center gap-2 justify-self-end rounded-lg bg-yellow-500 px-3 py-2.5 text-sm font-bold text-white transition-colors hover:bg-yellow-400 sm:px-4">
+            <Phone className="h-4 w-4" aria-hidden="true" />
+            Call Now
+          </a>
         </div>
       </div>
 
-      <nav aria-label="Page sections" className="border-t border-slate-100">
+      <nav aria-label="Page sections" className="border-y border-yellow-500/30 bg-blue-950">
         <div className="container mx-auto px-4">
           <div className="flex items-center gap-1 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
             {NAV_LINKS.map((link) => (
@@ -51,7 +50,7 @@ export default function HomeHeader() {
                 key={link.id}
                 type="button"
                 onClick={() => scrollToId(link.id)}
-                className="whitespace-nowrap rounded-lg px-3 py-2.5 text-[13px] font-semibold text-slate-700 transition-colors hover:bg-slate-50 hover:text-blue-700 sm:text-sm">
+                className="whitespace-nowrap px-3 py-2.5 text-[13px] font-semibold text-blue-50 transition-colors hover:text-yellow-400 sm:text-sm">
                 {link.label}
               </button>
             ))}

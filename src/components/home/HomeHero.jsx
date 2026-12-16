@@ -1,5 +1,5 @@
 import React, { useMemo } from 'react';
-import { Phone, Shield, CheckCircle2, CalendarCheck } from 'lucide-react';
+import { Phone, Shield, SquareCheck, CalendarCheck } from 'lucide-react';
 import useVisitorCity from '@/hooks/useVisitorCity';
 import { scrollToId } from '@/lib/scrollToSection';
 
@@ -25,14 +25,14 @@ const BENEFITS = [
 export default function HomeHero() {
   const city = useVisitorCity();
 
-  const { lead, accent } = useMemo(() => {
+  const { line1, line2, line3 } = useMemo(() => {
     const service = new URLSearchParams(window.location.search).get('service');
     const place = city ? `in ${city}` : 'in New Jersey';
     if (service && SERVICE_HEADLINES[service]) {
-      return { lead: SERVICE_HEADLINES[service], accent: place };
+      return { line1: '', line2: SERVICE_HEADLINES[service], line3: place };
     }
     // Non-breaking space keeps "Garage Repair" together on narrow screens
-    return { lead: 'Fast 24-Hour Garage\u00A0Repair', accent: place };
+    return { line1: 'Fast 24-Hour', line2: 'Garage\u00A0Repair', line3: place };
   }, [city]);
 
   return (
@@ -49,50 +49,45 @@ export default function HomeHero() {
         className="absolute inset-0 h-full w-full object-cover object-center" />
       <div
         className="absolute inset-0"
-        style={{ background: 'linear-gradient(135deg, rgba(9,24,66,0.93), rgba(13,34,88,0.78))' }} />
+        style={{ background: 'linear-gradient(180deg, rgba(6,18,50,0.94), rgba(10,26,70,0.88))' }} />
 
       <div className="relative z-10 container mx-auto px-4 py-12 sm:py-16 lg:py-24">
-        <div className="max-w-2xl">
-          <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-yellow-400/40 bg-yellow-400/10 px-3 py-1.5">
-            <span className="h-2 w-2 animate-pulse rounded-full bg-green-400" aria-hidden="true" />
-            <span className="text-[11px] font-bold uppercase tracking-wide text-yellow-300 sm:text-xs">
-              Technicians on call 24/7 · Emergency dispatch
-            </span>
-          </div>
-
-          <h1 className="mb-5 text-[2.1rem] font-extrabold leading-[1.08] tracking-tight sm:text-5xl lg:text-6xl">
-            <span className="block text-white">{lead}</span>
-            <span className="block text-yellow-400">{accent}</span>
+        <div className="mx-auto max-w-2xl text-center">
+          <h1 className="mb-6 text-[2rem] font-extrabold leading-[1.08] tracking-tight sm:text-5xl lg:text-6xl">
+            {line1 && <span className="block text-white">{line1}</span>}
+            <span className="block text-yellow-400">{line2}</span>
+            <span className="mt-1 block text-[1.55rem] font-bold text-white sm:text-3xl lg:text-4xl">{line3}</span>
           </h1>
 
-          <p className="mb-6 max-w-xl text-base leading-relaxed text-blue-50/90 sm:text-lg">
-            If your garage door is broken right now, call us. A licensed, insured technician is
-            dispatched across New Jersey with same-day repair on most doors.
+          <p className="mx-auto mb-7 max-w-xl text-[15px] leading-relaxed text-blue-50/90 sm:text-lg">
+            If your garage door is broken right now, call us. We answer 24/7, give you a clear price up
+            front, and have a technician at your home today.
           </p>
 
-          <div className="flex flex-wrap items-center gap-x-2.5 gap-y-1.5">
+          <div className="flex items-center justify-center gap-2">
             <Shield className="h-5 w-5 flex-shrink-0 text-yellow-400" aria-hidden="true" />
-            <span className="text-sm font-semibold sm:text-base">Trusted, Licensed &amp; Qualified</span>
-            <span className="text-lg leading-none tracking-[0.08em] text-yellow-400" aria-label="Rated 5 out of 5 stars">
-              ★★★★★
-            </span>
-            <span className="text-sm font-semibold sm:text-base">5.0 (560+ reviews)</span>
+            <span className="text-[15px] font-bold sm:text-lg">Trusted, Licensed &amp; Qualified</span>
           </div>
 
-          <hr className="my-6 max-w-xl border-white/20" />
+          <div className="mt-3 flex items-center justify-center gap-2">
+            <span className="text-base leading-none tracking-[0.08em] text-yellow-400 sm:text-lg" aria-label="Rated 5 out of 5 stars">
+              ★★★★★
+            </span>
+            <span className="text-[15px] font-semibold sm:text-base">5.0 (560+ reviews)</span>
+          </div>
 
-          <ul className="mb-8 grid max-w-xl gap-2.5 sm:grid-cols-2">
+          <div className="mx-auto my-7 h-px w-2/3 max-w-sm bg-yellow-400/40" />
+
+          <ul className="mx-auto mb-8 w-fit space-y-3 text-left">
             {BENEFITS.map((benefit) => (
-              <li key={benefit} className="flex items-center gap-2.5 text-sm font-semibold sm:text-base">
-                <span className="flex h-5 w-5 flex-shrink-0 items-center justify-center rounded-full bg-yellow-400">
-                  <CheckCircle2 className="h-3.5 w-3.5 text-blue-950" aria-hidden="true" />
-                </span>
+              <li key={benefit} className="flex items-center gap-3 text-[15px] font-semibold sm:text-lg">
+                <SquareCheck className="h-5 w-5 flex-shrink-0 text-yellow-400" aria-hidden="true" />
                 {benefit}
               </li>
             ))}
           </ul>
 
-          <div className="flex flex-col gap-3 sm:flex-row">
+          <div className="hidden justify-center gap-3 lg:flex">
             <a
               href={`tel:${PHONE}`}
               aria-label="Call ProLine Garage Door at (201) 503-3118"
