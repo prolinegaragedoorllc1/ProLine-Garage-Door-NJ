@@ -10,15 +10,19 @@ import { BrowserRouter as Router, Route, Routes } from 'react-router-dom';
 import PageNotFound from './lib/PageNotFound';
 import { AuthProvider, useAuth } from '@/lib/AuthContext';
 import UserNotRegisteredError from '@/components/UserNotRegisteredError';
-import FAQ from './pages/faq';
-import Blog from './pages/blog';
-import BlogArticle from './pages/blog-article';
-import SpringRepair from './pages/services/spring-repair';
-import CableRepair from './pages/services/cable-repair';
-import RollerReplacement from './pages/services/roller-replacement';
-import PanelReplacement from './pages/services/panel-replacement';
-import GarageDoorOpeners from './pages/services/garage-door-openers';
-import About from './pages/about';
+import { lazy, Suspense } from 'react';
+
+// Secondary routes load as separate chunks so the landing page ships much less
+// JavaScript on first load, which is the main lever on Total Blocking Time.
+const FAQ = lazy(() => import('./pages/faq'));
+const Blog = lazy(() => import('./pages/blog'));
+const BlogArticle = lazy(() => import('./pages/blog-article'));
+const SpringRepair = lazy(() => import('./pages/services/spring-repair'));
+const CableRepair = lazy(() => import('./pages/services/cable-repair'));
+const RollerReplacement = lazy(() => import('./pages/services/roller-replacement'));
+const PanelReplacement = lazy(() => import('./pages/services/panel-replacement'));
+const GarageDoorOpeners = lazy(() => import('./pages/services/garage-door-openers'));
+const About = lazy(() => import('./pages/about'));
 
 const { Pages, Layout, mainPage } = pagesConfig;
 const mainPageKey = mainPage ?? Object.keys(Pages)[0];
@@ -53,6 +57,11 @@ const AuthenticatedApp = () => {
 
   // Render the main app
   return (
+    <Suspense fallback={
+      <div className="fixed inset-0 flex items-center justify-center">
+        <div className="w-8 h-8 border-4 border-slate-200 border-t-slate-800 rounded-full animate-spin"></div>
+      </div>
+    }>
     <Routes>
       <Route path="/" element={
         <LayoutWrapper currentPageName={mainPageKey}>
@@ -81,6 +90,7 @@ const AuthenticatedApp = () => {
       <Route path="/about" element={<About />} />
       <Route path="*" element={<PageNotFound />} />
     </Routes>
+    </Suspense>
   );
 };
 
