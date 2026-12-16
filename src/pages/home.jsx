@@ -3,6 +3,7 @@ import useVisitorCity from '@/hooks/useVisitorCity';
 const ServiceAreaMap = lazy(() => import('../components/ServiceAreaMap'));
 const GoogleReviewsCarousel = lazy(() => import('../components/GoogleReviewsCarousel'));
 const WhyBestSection = lazy(() => import('../components/WhyBestSection'));
+const ServiceAreaSection = lazy(() => import('../components/ServiceAreaSection'));
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import {
@@ -17,8 +18,7 @@ import {
   Clock,
   Award,
   ChevronRight,
-  ChevronDown,
-  MapPin } from
+  ChevronDown } from
 'lucide-react';
 import { Link } from 'react-router-dom';
 import { getTrackingParams } from '@/lib/TrackingParamPreserver';
@@ -55,8 +55,8 @@ function getHeroContent(city) {
 }
 
 
-const GoogleLogo = () =>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" className="w-6 h-6 flex-shrink-0">
+const GoogleLogo = ({ className = 'w-6 h-6 flex-shrink-0' }) =>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" className={className}>
     <path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z" />
     <path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z" />
     <path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z" />
@@ -259,22 +259,19 @@ export default function Home() {
         </div>
       </a>
 
-      {/* Trust Bar - sticky below header (Desktop only) */}
-      <div className="hidden md:block bg-blue-800 text-white py-2.5 sticky z-40" style={{ top: headerHeight }}>
+      {/* Hero Trust Bar — Google reviews credibility line */}
+      <div className="bg-blue-800 text-white py-2.5 md:sticky z-40" style={{ top: headerHeight }}>
         <div className="container mx-auto px-4">
-          <div className="flex flex-wrap justify-center gap-x-8 gap-y-1 text-sm font-medium">
+          <div className="flex flex-wrap items-center justify-center gap-x-3 gap-y-1.5 text-sm font-semibold">
             <div className="flex items-center gap-2">
-              <CheckCircle2 className="w-4 h-4 text-yellow-400" />
-              <span>Same Day Service</span>
+              <GoogleLogo className="w-4 h-4 flex-shrink-0" />
+              <span className="text-amber-400 text-base leading-none tracking-[0.12em]" aria-label="Rated 5 out of 5 stars">★★★★★</span>
+              <span className="text-white">(560+ Google Reviews)</span>
             </div>
-            <div className="flex items-center gap-2">
-              <CheckCircle2 className="w-4 h-4 text-yellow-400" />
-              <span>No Hidden Fees</span>
-            </div>
-            <div className="flex items-center gap-2">
-              <CheckCircle2 className="w-4 h-4 text-yellow-400" />
-              <span>5/5 Rating on Google</span>
-            </div>
+            <span className="hidden sm:block h-4 w-px bg-white/30" aria-hidden="true" />
+            <span className="text-white">Licensed, Insured &amp; Bonded</span>
+            <span className="hidden sm:block h-4 w-px bg-white/30" aria-hidden="true" />
+            <span className="text-white">No Hidden Fees</span>
           </div>
         </div>
       </div>
@@ -512,19 +509,10 @@ export default function Home() {
         <GoogleReviewsCarousel />
       </Suspense>
 
-      {/* Service Areas Section */}
-      <section className="py-16 bg-white border-t border-slate-100">
-        <div className="container mx-auto px-4 text-center">
-          <div className="flex items-center justify-center gap-3 mb-4">
-            <MapPin className="w-7 h-7 text-blue-600" aria-hidden="true" />
-            <h2 className="text-3xl md:text-4xl font-bold text-slate-900">Service Areas</h2>
-          </div>
-          <p className="text-lg text-blue-700 font-semibold mb-4">Serving New Jersey</p>
-          <p className="text-slate-600 text-lg max-w-4xl mx-auto">
-            Bergen, Hudson, Essex, Union, Middlesex, Monmouth, Ocean, Passaic, Morris, Somerset, Hunterdon, Warren, Sussex, Mercer, Burlington, Camden, Gloucester, Atlantic, Cape May, Cumberland, Salem County and surrounding areas.
-          </p>
-        </div>
-      </section>
+      {/* Service Area Section */}
+      <Suspense fallback={<div className="py-20 bg-slate-900" />}>
+        <ServiceAreaSection />
+      </Suspense>
 
       {/* Contact CTA */}
       <section className="py-20 bg-blue-800 text-white">
