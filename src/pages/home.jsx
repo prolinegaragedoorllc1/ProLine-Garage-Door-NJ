@@ -49,9 +49,9 @@ function getHeroContent(city) {
   const loc = city ? `in ${city}` : 'In Your Area';
 
   if (service && SERVICE_HERO_MAP[service]) {
-    return { h1: `${SERVICE_HERO_MAP[service].h1} ${loc}`, subtitle: SERVICE_HERO_MAP[service].subtitle };
+    return { h1: `${SERVICE_HERO_MAP[service].h1} ${loc}` };
   }
-  return { h1: `Garage Door Repair ${loc}`, subtitle: 'Fast 24-Hour Garage Repair in New Jersey' };
+  return { h1: '24-Hour Garage Door Repair In New Jersey' };
 }
 
 
@@ -259,19 +259,18 @@ export default function Home() {
         </div>
       </a>
 
-      {/* Hero Trust Bar — Google reviews credibility line */}
+      {/* Trust Bar — sticky below header */}
       <div className="bg-blue-800 text-white py-2.5 md:sticky z-40" style={{ top: headerHeight }}>
         <div className="container mx-auto px-4">
-          <div className="flex flex-wrap items-center justify-center gap-x-3 gap-y-1.5 text-sm font-semibold">
+          <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-1 text-sm font-semibold">
             <div className="flex items-center gap-2">
-              <GoogleLogo className="w-4 h-4 flex-shrink-0" />
-              <span className="text-amber-400 text-base leading-none tracking-[0.12em]" aria-label="Rated 5 out of 5 stars">★★★★★</span>
-              <span className="text-white">(560+ Google Reviews)</span>
+              <CheckCircle2 className="w-4 h-4 text-amber-400" aria-hidden="true" />
+              <span>Same Day Service</span>
             </div>
-            <span className="hidden sm:block h-4 w-px bg-white/30" aria-hidden="true" />
-            <span className="text-white">Licensed, Insured &amp; Bonded</span>
-            <span className="hidden sm:block h-4 w-px bg-white/30" aria-hidden="true" />
-            <span className="text-white">No Hidden Fees</span>
+            <div className="flex items-center gap-2">
+              <CheckCircle2 className="w-4 h-4 text-amber-400" aria-hidden="true" />
+              <span>No Hidden Fees</span>
+            </div>
           </div>
         </div>
       </div>
@@ -298,9 +297,12 @@ export default function Home() {
             <h1 id="main-headline" className="text-4xl md:text-6xl font-bold mb-4 leading-tight drop-shadow-lg">
               <span id="city-name">{heroContent.h1}</span>
             </h1>
-            <h2 className="text-xl md:text-2xl font-semibold text-yellow-400 mb-4 drop-shadow">
-              {heroContent.subtitle}
-            </h2>
+            <div className="flex flex-wrap items-center gap-x-2.5 gap-y-1.5 mb-6">
+              <Shield className="w-5 h-5 md:w-6 md:h-6 text-amber-400 flex-shrink-0" aria-hidden="true" />
+              <span className="text-white font-semibold text-base md:text-lg drop-shadow">Trusted, Licensed &amp; Qualified</span>
+              <span className="text-amber-400 text-lg md:text-xl leading-none tracking-[0.08em]" aria-label="Rated 5 out of 5 stars">★★★★★</span>
+              <span className="text-white font-semibold text-base md:text-lg drop-shadow">5.0 (560+ reviews)</span>
+            </div>
             <div className="flex items-center gap-2 mb-8">
               <span className="w-3 h-3 rounded-full bg-green-400 inline-block animate-pulse"></span>
               <span className="text-green-300 font-bold text-base drop-shadow">Tech Arrives in 30-60 Min</span>
