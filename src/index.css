@@ -155,4 +155,12 @@ button:focus-visible {
   body {
     @apply bg-background text-foreground;
   }
+  html {
+    scroll-behavior: smooth;
+  }
+  /* In-page anchors need room for the sticky header */
+  section[id],
+  div[id="reviews"] {
+    scroll-margin-top: 7.5rem;
+  }
 }
