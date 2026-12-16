@@ -6,6 +6,7 @@ const CITIES = [
   'New Brunswick', 'Trenton', 'Princeton', 'Bridgewater', 'Morristown',
   'Middletown', 'Old Bridge', 'Lakewood', 'Toms River', 'Freehold',
   'Evesham', 'Bayonne', 'Clifton', 'Wayne',
+  'Sparta', 'Mendham', 'Across NJ',
 ];
 
 export default function ServiceAreaSection() {
@@ -28,13 +29,6 @@ export default function ServiceAreaSection() {
               <span className="text-slate-100 text-sm font-semibold leading-tight">{city}</span>
             </div>
           ))}
-
-          <div className="flex items-center gap-2 rounded-xl border border-amber-400/40 bg-slate-800/80 px-3.5 py-3">
-            <MapPin className="w-4 h-4 text-amber-400 flex-shrink-0" aria-hidden="true" />
-            <span className="text-slate-100 text-sm font-semibold leading-tight">
-              Sparta<br />Mendham<br />Across NJ
-            </span>
-          </div>
         </div>
       </div>
     </section>
