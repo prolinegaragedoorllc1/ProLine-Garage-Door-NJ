@@ -236,7 +236,7 @@ export default function Home() {
                   <Phone className="w-7 h-7 text-white" aria-hidden="true" />
                 </div>
                 <div className="flex flex-col leading-tight">
-                  <span className="text-white text-sm font-semibold">Same-Day Service</span>
+                  <span className="text-white text-sm font-semibold">Call Now - Free Inspection</span>
                   <span className="text-white font-bold text-2xl md:text-3xl" dir="ltr">(201) 503-3118</span>
                 </div>
               </div>
