@@ -70,7 +70,7 @@ export default function RollerReplacement() {
                 📞 Call Now — Fast Turnaround
               </a>
             </div>
-            <div className="rounded-2xl overflow-hidden shadow-xl">
+            <div className="img-brand relative rounded-2xl overflow-hidden shadow-xl">
               <img
                 src="https://media.base44.com/images/public/6940c0d91636ce363ecbf035/00524cae3_garage-door-roller-pl9nfuha3izcyxmkd84kl0hbeycz5wex54lgseq434.jpg"
                 alt="Garage door roller replacement service"

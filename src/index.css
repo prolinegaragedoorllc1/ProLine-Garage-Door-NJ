@@ -164,3 +164,36 @@ button:focus-visible {
     scroll-margin-top: 7.5rem;
   }
 }
+
+/* Small brand mark in the corner of every photo */
+.img-brand {
+  position: relative;
+}
+
+.img-brand::after {
+  content: '';
+  position: absolute;
+  right: 8px;
+  bottom: 8px;
+  width: 68px;
+  height: 46px;
+  border-radius: 6px;
+  background-color: rgba(255, 255, 255, 0.9);
+  background-image: url('https://media.base44.com/images/public/6940c0d91636ce363ecbf035/808ce57a456fadf34fd2b359306adeaf_proline-watermark.webp');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 58px auto;
+  box-shadow: 0 1px 4px rgba(15, 23, 42, 0.2);
+  pointer-events: none;
+  z-index: 1;
+}
+
+@media (min-width: 768px) {
+  .img-brand::after {
+    right: 10px;
+    bottom: 10px;
+    width: 84px;
+    height: 56px;
+    background-size: 72px auto;
+  }
+}

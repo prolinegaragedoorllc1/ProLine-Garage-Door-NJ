@@ -50,14 +50,16 @@ export default function OtherRepairsGrid() {
             <article
               key={repair.title}
               className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition-shadow hover:shadow-lg">
-              <img
-                src={repair.image}
-                alt={repair.title}
-                loading="lazy"
-                decoding="async"
-                width="400"
-                height="224"
-                className="h-44 w-full object-cover" />
+              <div className="img-brand relative">
+                <img
+                  src={repair.image}
+                  alt={repair.title}
+                  loading="lazy"
+                  decoding="async"
+                  width="400"
+                  height="224"
+                  className="h-44 w-full object-cover" />
+              </div>
               <div className="p-5">
                 <h3 className="mb-2 text-lg font-bold text-slate-900">{repair.title}</h3>
                 <p className="text-sm leading-relaxed text-slate-600">{repair.description}</p>

@@ -85,7 +85,7 @@ export default function Blog() {
                onClick={() => window.scrollTo(0, 0)}
                className="group bg-white rounded-2xl border border-slate-200 overflow-hidden hover:shadow-lg transition-shadow"
              >
-                <div className="relative h-48 overflow-hidden">
+                <div className="img-brand relative h-48 overflow-hidden">
                   <img
                     src={article.image}
                     alt={article.title}

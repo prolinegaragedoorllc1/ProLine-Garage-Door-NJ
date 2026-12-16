@@ -68,7 +68,7 @@ export default function SpringRepair() {
                 📞 Call Now — Same Day Service
               </a>
             </div>
-            <div className="rounded-2xl overflow-hidden shadow-xl">
+            <div className="img-brand relative rounded-2xl overflow-hidden shadow-xl">
               <img
                 src="https://media.base44.com/images/public/6940c0d91636ce363ecbf035/60873316b4fbf15170772929fff30787_page-spring-img.webp"
                 alt="Garage door spring replacement technician"

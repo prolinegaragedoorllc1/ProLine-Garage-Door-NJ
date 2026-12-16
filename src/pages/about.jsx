@@ -48,7 +48,7 @@ export default function About() {
                 Today we serve communities throughout Bergen County, Passaic County, Morris County, and beyond — handling everything from emergency spring repairs to full opener installations. Most of our business comes from referrals, and we take that as the highest compliment.
               </p>
             </div>
-            <div className="rounded-2xl overflow-hidden shadow-xl">
+            <div className="img-brand relative rounded-2xl overflow-hidden shadow-xl">
               <img
                 src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?w=800&q=80"
                 alt="ProLine garage door technician at work"

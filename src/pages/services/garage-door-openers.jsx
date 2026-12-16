@@ -76,7 +76,7 @@ export default function GarageDoorOpeners() {
                 📞 Call Now — Same Day Repair
               </a>
             </div>
-            <div className="rounded-2xl overflow-hidden shadow-xl">
+            <div className="img-brand relative rounded-2xl overflow-hidden shadow-xl">
               <img
                 src="https://media.base44.com/images/public/6940c0d91636ce363ecbf035/5071b4d89f2b2e50bb30beb8127dc954_page-opener.webp"
                 alt="Garage door opener installation"

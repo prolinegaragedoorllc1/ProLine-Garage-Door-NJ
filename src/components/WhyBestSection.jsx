@@ -18,7 +18,7 @@ export default function WhyBestSection() {
 
           {/* Image - aligned to top */}
           <div className="w-full lg:w-[44%] flex-shrink-0 lg:self-start">
-            <div className="rounded-2xl overflow-hidden shadow-xl">
+            <div className="img-brand relative rounded-2xl overflow-hidden shadow-xl">
               <img
                 src="https://media.base44.com/images/public/6940c0d91636ce363ecbf035/10622587b473840521539b1ae2b24c88_proline-tech.webp"
                 alt="ProLine Garage Door technicians installing a new garage door"
