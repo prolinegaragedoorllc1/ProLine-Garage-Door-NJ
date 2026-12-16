@@ -56,38 +56,13 @@ export default function HomeContactSection() {
   return (
     <section id="contact-form" className="bg-blue-800 py-14 text-white sm:py-20">
       <div className="container mx-auto px-4">
-        <div className="mx-auto grid max-w-5xl items-start gap-10 lg:grid-cols-[1fr_1.15fr]">
-          <div>
+        <div className="mx-auto grid max-w-5xl items-start gap-8 lg:grid-cols-[1fr_1.15fr] lg:gap-x-12 lg:gap-y-6">
+          <div className="lg:col-start-1 lg:row-start-1">
             <p className="mb-2 text-xs font-bold tracking-[0.22em] text-yellow-400">BOOK YOUR REPAIR</p>
-            <h2 className="mb-3 text-3xl font-bold leading-tight sm:text-4xl">Request Immediate Service</h2>
-            <p className="mb-7 text-base leading-relaxed text-blue-100">
-              Tell us what the door is doing and we will call you back to confirm a same-day arrival
-              window. No obligation, and no hidden fees.
-            </p>
-
-            <div className="space-y-4">
-              <a href="tel:+12015033118" className="flex items-center gap-3 text-slate-100 hover:text-white">
-                <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-white/10">
-                  <Phone className="h-5 w-5 text-yellow-400" aria-hidden="true" />
-                </span>
-                <span className="text-lg font-bold" dir="ltr">(201) 503-3118</span>
-              </a>
-              <a href="mailto:info@prolinegaragedoorllc.com" className="flex items-center gap-3 text-slate-100 hover:text-white">
-                <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-white/10">
-                  <Mail className="h-5 w-5 text-yellow-400" aria-hidden="true" />
-                </span>
-                <span className="text-sm font-semibold">info@prolinegaragedoorllc.com</span>
-              </a>
-              <div className="flex items-center gap-3 text-slate-100">
-                <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-white/10">
-                  <Clock className="h-5 w-5 text-yellow-400" aria-hidden="true" />
-                </span>
-                <span className="text-sm font-semibold">Open 24/7 for emergency calls</span>
-              </div>
-            </div>
+            <h2 className="text-3xl font-bold leading-tight sm:text-4xl">Request Immediate Service</h2>
           </div>
 
-          <div className="rounded-2xl bg-white p-5 shadow-xl sm:p-7">
+          <div className="rounded-2xl bg-white p-5 shadow-xl sm:p-7 lg:col-start-2 lg:row-span-2 lg:row-start-1">
             {formSent ? (
               <div className="py-10 text-center">
                 <CheckCircle2 className="mx-auto mb-4 h-14 w-14 text-green-600" aria-hidden="true" />
@@ -179,6 +154,34 @@ export default function HomeContactSection() {
                 </button>
               </form>
             )}
+          </div>
+
+          <div className="lg:col-start-1 lg:row-start-2">
+            <p className="mb-6 text-base leading-relaxed text-blue-100">
+              Tell us what the door is doing and we will call you back to confirm a same-day arrival
+              window. No obligation, and no hidden fees.
+            </p>
+
+            <div className="space-y-4">
+              <a href="tel:+12015033118" className="flex items-center gap-3 text-slate-100 hover:text-white">
+                <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-white/10">
+                  <Phone className="h-5 w-5 text-yellow-400" aria-hidden="true" />
+                </span>
+                <span className="text-lg font-bold" dir="ltr">(201) 503-3118</span>
+              </a>
+              <a href="mailto:info@prolinegaragedoorllc.com" className="flex items-center gap-3 text-slate-100 hover:text-white">
+                <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-white/10">
+                  <Mail className="h-5 w-5 text-yellow-400" aria-hidden="true" />
+                </span>
+                <span className="text-sm font-semibold">info@prolinegaragedoorllc.com</span>
+              </a>
+              <div className="flex items-center gap-3 text-slate-100">
+                <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-white/10">
+                  <Clock className="h-5 w-5 text-yellow-400" aria-hidden="true" />
+                </span>
+                <span className="text-sm font-semibold">Open 24/7 for emergency calls</span>
+              </div>
+            </div>
           </div>
         </div>
       </div>
