@@ -8,8 +8,6 @@ const CITIES = [
   'Evesham', 'Bayonne', 'Clifton', 'Wayne',
 ];
 
-const MAP_IMAGE = 'https://media.base44.com/images/public/6940c0d91636ce363ecbf035/97963772d2fdbe67e9717b36ff6ecd3c_nj-service-area-map.webp';
-
 export default function ServiceAreaSection() {
   return (
     <section id="service-area" className="py-20 bg-slate-900">
@@ -21,7 +19,7 @@ export default function ServiceAreaSection() {
           </h2>
         </div>
 
-        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 max-w-4xl mx-auto mb-12">
+        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 max-w-4xl mx-auto">
           {CITIES.map((city) => (
             <div
               key={city}
@@ -30,17 +28,6 @@ export default function ServiceAreaSection() {
               <span className="text-slate-100 text-sm font-semibold leading-tight">{city}</span>
             </div>
           ))}
-        </div>
-
-        <div className="max-w-3xl mx-auto rounded-2xl border border-amber-400/40 overflow-hidden bg-slate-950">
-          <img
-            src={MAP_IMAGE}
-            alt="Map of New Jersey showing ProLine Garage Door service areas"
-            loading="lazy"
-            decoding="async"
-            width="1200"
-            height="2168"
-            className="w-full h-auto block" />
         </div>
       </div>
     </section>
