@@ -176,7 +176,7 @@ export default function Home() {
             {/* Logo */}
             <div className="flex-shrink-0">
               <img
-                src="https://media.base44.com/images/public/6940c0d91636ce363ecbf035/0f4671081_WebsiteLOGO.png"
+                src="https://media.base44.com/images/public/6940c0d91636ce363ecbf035/0aa3b8802cb30d7717579ad62c18688e_logo-400.png"
                 alt="ProLine Garage Door LLC"
                 className="h-20 md:h-28 w-auto"
                 width="200"
@@ -283,12 +283,14 @@ export default function Home() {
       <section className="relative min-h-[75vh] flex items-center text-white overflow-hidden">
         {/* Real <img> for LCP — browser can measure, prioritize, and report this as LCP element */}
         <img
-          src="https://media.base44.com/images/public/6940c0d91636ce363ecbf035/76e9bd3ad_new-background.png"
+          src="https://media.base44.com/images/public/6940c0d91636ce363ecbf035/1fdd748961b05c2b878e9eaf507553e2_hero-1200.webp"
           alt=""
           aria-hidden="true"
           fetchpriority="high"
           loading="eager"
           decoding="sync"
+          width="1024"
+          height="683"
           className="absolute inset-0 w-full h-full object-cover object-center" />
         
         {/* Dark overlay */}

@@ -13,7 +13,7 @@ export default function PrivacyPolicy() {
           <div className="flex justify-between items-center">
             <Link to="/" className="flex items-center gap-3">
               <img 
-                src="https://media.base44.com/images/public/6940c0d91636ce363ecbf035/0f4671081_WebsiteLOGO.png" 
+                src="https://media.base44.com/images/public/6940c0d91636ce363ecbf035/0aa3b8802cb30d7717579ad62c18688e_logo-400.png" 
                 alt="ProLine Garage Door LLC" 
                 className="h-12 md:h-16 w-auto"
               />

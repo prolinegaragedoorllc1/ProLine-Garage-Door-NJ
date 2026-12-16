@@ -9,9 +9,12 @@
     <link rel="icon" type="image/png" href="/favicon-32x32.png" />
     <link rel="manifest" href="/manifest.json" />
 
+    <!-- Preconnect to the image CDN (hero + logo) -->
+    <link rel="preconnect" href="https://media.base44.com" crossorigin />
+
     <!-- Preload LCP assets -->
-    <link rel="preload" as="image" href="https://media.base44.com/images/public/6940c0d91636ce363ecbf035/f38147d42_Website-background-updated.jpg" />
-    <link rel="preload" as="image" href="https://media.base44.com/images/public/6940c0d91636ce363ecbf035/0f4671081_WebsiteLOGO.png" />
+    <link rel="preload" as="image" type="image/webp" fetchpriority="high" href="https://media.base44.com/images/public/6940c0d91636ce363ecbf035/1fdd748961b05c2b878e9eaf507553e2_hero-1200.webp" />
+    <link rel="preload" as="image" type="image/png" href="https://media.base44.com/images/public/6940c0d91636ce363ecbf035/0aa3b8802cb30d7717579ad62c18688e_logo-400.png" />
 
     <!-- Redirect handler (inline, must run early) -->
     <script>
@@ -102,7 +105,7 @@
       })();
     </script>
     <!-- CallRail call tracking -->
-    <script type="text/javascript" src="//cdn.callrail.com/companies/235432226/79d0c13b9e8b2440af27/12/swap.js"></script>
+    <script type="text/javascript" async src="//cdn.callrail.com/companies/235432226/79d0c13b9e8b2440af27/12/swap.js"></script>
   </head>
   <body>
     <!-- Google Tag Manager (noscript) -->

@@ -29,7 +29,7 @@ export default function SiteHeader() {
             {/* Logo */}
             <Link to="/" className="flex-shrink-0">
               <img
-                src="https://media.base44.com/images/public/6940c0d91636ce363ecbf035/0f4671081_WebsiteLOGO.png"
+                src="https://media.base44.com/images/public/6940c0d91636ce363ecbf035/0aa3b8802cb30d7717579ad62c18688e_logo-400.png"
                 alt="ProLine Garage Door LLC"
                 className="h-16 md:h-20 w-auto"
               />
@@ -129,7 +129,7 @@ export default function SiteHeader() {
           {/* Drawer */}
           <div className="relative ml-auto w-80 max-w-full bg-white h-full shadow-2xl flex flex-col overflow-y-auto">
             <div className="flex items-center justify-between px-6 py-5 border-b border-slate-100">
-              <img src="https://media.base44.com/images/public/6940c0d91636ce363ecbf035/0f4671081_WebsiteLOGO.png" alt="ProLine" className="h-12 w-auto" />
+              <img src="https://media.base44.com/images/public/6940c0d91636ce363ecbf035/0aa3b8802cb30d7717579ad62c18688e_logo-400.png" alt="ProLine" className="h-12 w-auto" />
               <button onClick={() => setMenuOpen(false)} className="p-2 rounded-lg hover:bg-slate-100">
                 <X className="w-6 h-6 text-slate-700" />
               </button>

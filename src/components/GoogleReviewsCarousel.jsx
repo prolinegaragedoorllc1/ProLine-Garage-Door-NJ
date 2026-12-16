@@ -82,7 +82,7 @@ function ReviewCard({ review, expanded, onToggle }) {
       <div className="flex items-start justify-between gap-3 mb-4">
         <div className="flex items-center gap-3">
           {review.avatarImg ?
-          <img src={review.avatarImg} alt={review.name} className="w-10 h-10 rounded-full object-cover flex-shrink-0" /> :
+          <img src={review.avatarImg} alt={review.name} loading="lazy" decoding="async" width="40" height="40" className="w-10 h-10 rounded-full object-cover flex-shrink-0" /> :
 
           <div className={`w-10 h-10 rounded-full ${review.color} flex items-center justify-center text-white font-bold text-base flex-shrink-0`}>
               {review.avatar}

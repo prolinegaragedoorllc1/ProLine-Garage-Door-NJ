@@ -54,7 +54,7 @@ export default function PageLayout({ children }) {
             {/* Logo */}
             <Link to="/" className="flex-shrink-0">
               <img
-                src="https://media.base44.com/images/public/6940c0d91636ce363ecbf035/0f4671081_WebsiteLOGO.png"
+                src="https://media.base44.com/images/public/6940c0d91636ce363ecbf035/0aa3b8802cb30d7717579ad62c18688e_logo-400.png"
                 alt="ProLine Garage Door LLC"
                 className="h-20 md:h-28 w-auto"
               />
