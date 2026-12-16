@@ -18,7 +18,7 @@ const SERVICE_HEADLINES = {
 const BENEFITS = [
   'Same-Day Service',
   'All major brands serviced',
-  'Upfront written pricing',
+  'Upfront Pricing',
   'No Hidden Fees',
 ];
 
