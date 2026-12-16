@@ -56,9 +56,28 @@
       })();
     </script>
 
-    <!-- Analytics — fully deferred via requestIdleCallback to minimize TBT -->
+    <!-- Guard: the Virtual Keyboard API throws a SecurityError inside cross-origin
+         iframes (such as the builder preview), so stop it breaking anything that probes it -->
     <script>
       (function() {
+        try {
+          var kb = navigator.keyboard;
+          if (kb && typeof kb.getLayoutMap === 'function') {
+            var originalGetLayoutMap = kb.getLayoutMap.bind(kb);
+            kb.getLayoutMap = function() {
+              try { return originalGetLayoutMap(); }
+              catch (e) { return Promise.resolve(new Map()); }
+            };
+          }
+        } catch (e) {}
+      })();
+    </script>
+
+    <!-- Analytics — deferred until after load, and never inside an embedded preview frame -->
+    <script>
+      (function() {
+        if (window.self !== window.top) return;
+
         function loadAnalytics() {
           // GA4 + Google Ads
           var s = document.createElement('script');
@@ -116,6 +135,8 @@
     <!-- CallRail call tracking — injected after the page load so it never blocks rendering -->
     <script>
       (function() {
+        if (window.self !== window.top) return;
+
         function loadCallRail() {
           if (window.__callrailLoaded) return;
           window.__callrailLoaded = true;
