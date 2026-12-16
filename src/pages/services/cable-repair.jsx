@@ -68,7 +68,7 @@ export default function CableRepair() {
                 📞 Call Now — Same Day Service
               </a>
             </div>
-            <div className="img-brand relative rounded-2xl overflow-hidden shadow-xl">
+            <div className="rounded-2xl overflow-hidden shadow-xl">
               <img
                 src="https://media.base44.com/images/public/6940c0d91636ce363ecbf035/5e428934a0794ba46584a459b4125007_page-cable.webp"
                 alt="Garage door cable repair technician"

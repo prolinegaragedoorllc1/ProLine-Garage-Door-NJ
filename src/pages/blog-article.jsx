@@ -193,7 +193,7 @@ export default function BlogArticle() {
       <PageLayout>
 
       {/* Article Hero */}
-      <div className="img-brand relative h-64 md:h-80 overflow-hidden">
+      <div className="relative h-64 md:h-80 overflow-hidden">
         <img src={article.image} alt={article.title} className="w-full h-full object-cover" />
         <div className="absolute inset-0 bg-gradient-to-t from-slate-900/80 to-slate-900/30" />
         <div className="absolute bottom-0 left-0 right-0 p-6 md:p-10">

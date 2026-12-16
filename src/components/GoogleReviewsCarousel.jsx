@@ -178,7 +178,7 @@ export default function GoogleReviewsCarousel() {
 
   return (
     <section
-      className="img-brand py-20 relative"
+      className="py-20 relative"
       style={{
         backgroundImage: 'linear-gradient(rgba(10,20,50,0.82), rgba(10,20,50,0.82)), url(https://media.base44.com/images/public/6940c0d91636ce363ecbf035/ee21b0ac41d001256549d6cef3fc60d3_reviews-bg.webp)',
         backgroundSize: 'cover',

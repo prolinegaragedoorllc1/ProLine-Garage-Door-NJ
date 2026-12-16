@@ -16,7 +16,7 @@ export default function ServiceGroup({
     <section id={id} className={`py-14 sm:py-20 ${tone === 'muted' ? 'bg-slate-50' : 'bg-white'}`}>
       <div className="container mx-auto px-4">
         <div className="grid items-center gap-8 lg:grid-cols-2 lg:gap-14">
-          <div className={`img-brand relative overflow-hidden rounded-2xl border border-slate-200 bg-slate-100 shadow-sm ${reverse ? 'lg:order-2' : ''}`}>
+          <div className={`overflow-hidden rounded-2xl border border-slate-200 bg-slate-100 shadow-sm ${reverse ? 'lg:order-2' : ''}`}>
             <img
               src={image}
               alt={imageAlt}

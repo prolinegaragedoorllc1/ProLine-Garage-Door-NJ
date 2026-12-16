@@ -17,7 +17,7 @@ export default function ServiceHero({ title, subtitle, backgroundImage, heroFeat
   const heroTitle = serviceTitle || title;
 
   return (
-    <section className="img-brand relative text-white pt-10 pb-14 md:py-28 overflow-hidden">
+    <section className="relative text-white pt-10 pb-14 md:py-28 overflow-hidden">
       {/* Real <img> for LCP */}
       <img
         src={backgroundImage}

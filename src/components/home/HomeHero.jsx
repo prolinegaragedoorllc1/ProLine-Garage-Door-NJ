@@ -35,7 +35,7 @@ export default function HomeHero() {
   }, [city]);
 
   return (
-    <section id="top" className="img-brand relative overflow-hidden bg-blue-950 text-white">
+    <section id="top" className="relative overflow-hidden bg-blue-950 text-white">
       <img
         src={HERO_IMAGE}
         alt=""

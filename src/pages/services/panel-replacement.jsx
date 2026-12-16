@@ -65,7 +65,7 @@ export default function PanelReplacement() {
                 📞 Call for Same-Day Service
               </a>
             </div>
-            <div className="img-brand relative rounded-2xl overflow-hidden shadow-xl">
+            <div className="rounded-2xl overflow-hidden shadow-xl">
               <img
                 src="https://media.base44.com/images/public/6940c0d91636ce363ecbf035/a7cb82888_Garage-Door-Panel.jpg"
                 alt="Garage door panel replacement"
