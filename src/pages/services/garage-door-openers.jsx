@@ -78,8 +78,12 @@ export default function GarageDoorOpeners() {
             </div>
             <div className="rounded-2xl overflow-hidden shadow-xl">
               <img
-                src="https://media.base44.com/images/public/6940c0d91636ce363ecbf035/20fe26ae2_garage-door-opener.png"
+                src="https://media.base44.com/images/public/6940c0d91636ce363ecbf035/5071b4d89f2b2e50bb30beb8127dc954_page-opener.webp"
                 alt="Garage door opener installation"
+                loading="lazy"
+                decoding="async"
+                width="900"
+                height="593"
                 className="w-full h-80 object-cover object-center" />
             </div>
           </div>

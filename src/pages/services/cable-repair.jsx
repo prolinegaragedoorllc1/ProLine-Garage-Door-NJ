@@ -46,7 +46,7 @@ export default function CableRepair() {
       <ServiceHero
         title="Garage Door Cable Repair & Replacement"
         subtitle="Broken or frayed cable? A snapped cable can make your door dangerous — we'll fix it fast, the right way."
-        backgroundImage="https://media.base44.com/images/public/6940c0d91636ce363ecbf035/6d6d915ae_1.jpg"
+        backgroundImage="https://media.base44.com/images/public/6940c0d91636ce363ecbf035/57708c632d9c0ed3e707fdb355d179d0_hero-cable.webp"
         heroFeatures={heroFeatures}
       />
 
@@ -70,8 +70,12 @@ export default function CableRepair() {
             </div>
             <div className="rounded-2xl overflow-hidden shadow-xl">
               <img
-                src="https://media.base44.com/images/public/6940c0d91636ce363ecbf035/23fc1aa64_78159f53-ca6e-4116-9206-730ff48fb87d-8cefdb4c.png"
+                src="https://media.base44.com/images/public/6940c0d91636ce363ecbf035/5e428934a0794ba46584a459b4125007_page-cable.webp"
                 alt="Garage door cable repair technician"
+                loading="lazy"
+                decoding="async"
+                width="900"
+                height="405"
                 className="w-full h-80 object-cover object-center" />
             </div>
           </div>
