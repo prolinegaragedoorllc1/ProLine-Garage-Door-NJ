@@ -31,7 +31,8 @@ export default function HomeHero() {
     if (service && SERVICE_HEADLINES[service]) {
       return { lead: SERVICE_HEADLINES[service], accent: place };
     }
-    return { lead: 'Fast 24-Hour Garage Repair', accent: place };
+    // Non-breaking space keeps "Garage Repair" together on narrow screens
+    return { lead: 'Fast 24-Hour Garage\u00A0Repair', accent: place };
   }, [city]);
 
   return (
