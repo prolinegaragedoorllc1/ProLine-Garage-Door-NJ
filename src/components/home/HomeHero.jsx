@@ -31,8 +31,8 @@ export default function HomeHero() {
     if (service && SERVICE_HEADLINES[service]) {
       return { line1: '', line2: SERVICE_HEADLINES[service], line3: place };
     }
-    // Non-breaking space keeps "Garage Repair" together on narrow screens
-    return { line1: 'Fast 24-Hour', line2: 'Garage\u00A0Repair', line3: place };
+    // Non-breaking space keeps "Garage Door" together on narrow screens
+    return { line1: 'Fast 24-Hour', line2: 'Garage\u00A0Door Repair', line3: place };
   }, [city]);
 
   return (
