@@ -16,7 +16,7 @@ export default function HomeHeader() {
   return (
     <header id="home-sticky-top" className="sticky top-0 z-50 bg-white">
       <div className="container mx-auto px-4">
-        <div className="grid grid-cols-3 items-center gap-2 py-2 sm:py-2.5">
+        <div className="grid grid-cols-3 md:grid-cols-[auto_1fr_auto] items-center gap-2 py-2 sm:py-2.5">
           <button type="button" onClick={scrollToTop} className="justify-self-start" aria-label="ProLine Garage Door, back to top">
             <img
               src={LOGO}
@@ -34,12 +34,14 @@ export default function HomeHeader() {
 
           <a
             href={`tel:${PHONE}`}
-            aria-label="Call ProLine Garage Door now"
-            className="inline-flex items-center gap-2 justify-self-end rounded-lg bg-yellow-500 px-3 py-2.5 text-sm font-bold text-white transition-colors hover:bg-yellow-400 sm:px-4 md:px-5 md:py-3 md:text-base">
-            <Phone className="h-4 w-4 flex-shrink-0 md:h-5 md:w-5" aria-hidden="true" />
-            <span className="whitespace-nowrap">
-              Call Now
-              <span className="hidden md:inline" dir="ltr">&nbsp;(201) 503-3118</span>
+            aria-label="Call ProLine Garage Door at (201) 503-3118"
+            className="inline-flex items-center gap-2 justify-self-end rounded-lg bg-yellow-500 px-3 py-2.5 text-sm font-bold text-white transition-colors hover:bg-yellow-400 sm:px-4 md:gap-4 md:rounded-xl md:px-6 md:py-3">
+            <span className="flex-shrink-0 md:rounded-lg md:bg-white/20 md:p-2.5">
+              <Phone className="h-4 w-4 md:h-7 md:w-7" aria-hidden="true" />
+            </span>
+            <span className="whitespace-nowrap md:flex md:flex-col md:items-start md:leading-tight">
+              <span className="md:text-sm md:font-semibold">Call Now</span>
+              <span className="hidden md:block md:text-2xl md:font-bold lg:text-3xl" dir="ltr">(201) 503-3118</span>
             </span>
           </a>
         </div>
