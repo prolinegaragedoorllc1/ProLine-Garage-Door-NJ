@@ -6,6 +6,7 @@ const CITIES = [
   'New Brunswick', 'Trenton', 'Princeton', 'Bridgewater', 'Morristown',
   'Middletown', 'Old Bridge', 'Lakewood', 'Toms River', 'Freehold',
   'Evesham', 'Bayonne', 'Clifton', 'Wayne',
+  'Sparta', 'Mendham', 'Across NJ',
 ];
 
 export default function ServiceAreaSection() {

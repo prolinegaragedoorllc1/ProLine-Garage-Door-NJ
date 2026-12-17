@@ -20,14 +20,13 @@ export default function WhyBestSection() {
           <div className="w-full lg:w-[44%] flex-shrink-0 lg:self-start">
             <div className="rounded-2xl overflow-hidden shadow-xl">
               <img
-                src="https://media.base44.com/images/public/6940c0d91636ce363ecbf035/64f4c4b691e44ad961068cb821d25a95_whybest.webp"
-                alt="ProLine Garage Door Technician at work"
+                src="https://media.base44.com/images/public/6940c0d91636ce363ecbf035/10622587b473840521539b1ae2b24c88_proline-tech.webp"
+                alt="ProLine Garage Door technicians installing a new garage door"
                 loading="lazy"
                 decoding="async"
-                width="1024"
-                height="1024"
-                className="w-full object-cover object-top"
-                style={{ maxHeight: '500px' }}
+                width="1452"
+                height="1083"
+                className="block w-full h-auto"
               />
             </div>
           </div>
