@@ -9,5 +9,7 @@ export const base44 = createClient({
   serverUrl,
   token,
   functionsVersion,
-  requiresAuth: false
+  requiresAuth: false,
+  // A static export without the Base44 app id has no backend to report to.
+  analytics: { enabled: Boolean(appId) }
 });
