@@ -11,6 +11,7 @@ import DeferredMount from '@/components/DeferredMount';
 const WhyBestSection = lazy(() => import('@/components/WhyBestSection'));
 const GoogleReviewsCarousel = lazy(() => import('@/components/GoogleReviewsCarousel'));
 const ServiceAreaSection = lazy(() => import('@/components/ServiceAreaSection'));
+const HowItWorksSection = lazy(() => import('@/components/HowItWorksSection'));
 
 export default function Home() {
   return (
@@ -37,6 +38,12 @@ export default function Home() {
         <DeferredMount id="service-area" minHeight="500px" className="bg-slate-900">
           <Suspense fallback={<div className="py-20 bg-slate-900" />}>
             <ServiceAreaSection />
+          </Suspense>
+        </DeferredMount>
+
+        <DeferredMount minHeight="480px" className="bg-slate-900">
+          <Suspense fallback={<div className="py-20 bg-slate-900" />}>
+            <HowItWorksSection />
           </Suspense>
         </DeferredMount>
 
