@@ -46,14 +46,14 @@ export default function HomeHeader() {
       </div>
 
       <nav aria-label="Page sections" className="border-y border-yellow-500/30 bg-blue-950">
-        <div className="container mx-auto px-4">
-          <div className="flex items-center gap-1 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+        <div className="container mx-auto px-2 sm:px-4">
+          <div className="grid grid-cols-4 items-center">
             {NAV_LINKS.map((link) => (
               <button
                 key={link.id}
                 type="button"
                 onClick={() => scrollToId(link.id)}
-                className="whitespace-nowrap px-3 py-2.5 text-[13px] font-semibold text-blue-50 transition-colors hover:text-yellow-400 sm:text-sm">
+                className="whitespace-nowrap px-0.5 py-2.5 text-center text-[11px] font-semibold text-blue-50 transition-colors hover:text-yellow-400 sm:px-2 sm:text-sm">
                 {link.label}
               </button>
             ))}
