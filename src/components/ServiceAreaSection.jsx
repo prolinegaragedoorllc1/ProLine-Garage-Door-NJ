@@ -11,7 +11,7 @@ const CITIES = [
 
 export default function ServiceAreaSection() {
   return (
-    <section id="service-area" className="py-20 bg-slate-900">
+    <section className="py-20 bg-slate-900">
       <div className="container mx-auto px-4">
         <div className="text-center mb-10">
           <p className="text-amber-400 font-bold tracking-[0.22em] text-xs sm:text-sm mb-3">SERVICE AREA</p>

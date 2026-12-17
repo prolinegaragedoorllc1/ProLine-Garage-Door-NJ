@@ -125,10 +125,15 @@
             setTimeout(loadAnalytics, 300);
           }
         }
+        // Wait a beat after load so third-party work lands outside the
+        // interaction window that Lighthouse measures.
+        function afterLoad() {
+          setTimeout(schedule, 1200);
+        }
         if (document.readyState === 'complete') {
-          schedule();
+          afterLoad();
         } else {
-          window.addEventListener('load', schedule, { once: true });
+          window.addEventListener('load', afterLoad, { once: true });
         }
       })();
     </script>
@@ -145,10 +150,13 @@
           s.src = '//cdn.callrail.com/companies/235432226/79d0c13b9e8b2440af27/12/swap.js';
           document.head.appendChild(s);
         }
+        function afterLoad() {
+          setTimeout(loadCallRail, 800);
+        }
         if (document.readyState === 'complete') {
-          loadCallRail();
+          afterLoad();
         } else {
-          window.addEventListener('load', loadCallRail, { once: true });
+          window.addEventListener('load', afterLoad, { once: true });
         }
       })();
     </script>

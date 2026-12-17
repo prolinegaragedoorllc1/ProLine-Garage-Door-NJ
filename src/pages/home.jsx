@@ -5,6 +5,7 @@ import ServicesSection from '@/components/home/ServicesSection';
 import HomeContactSection from '@/components/home/HomeContactSection';
 import HomeFooter from '@/components/home/HomeFooter';
 import HomeStickyBar from '@/components/home/HomeStickyBar';
+import DeferredMount from '@/components/DeferredMount';
 
 // Below-the-fold sections stay in their own chunks to keep the first load light.
 const WhyBestSection = lazy(() => import('@/components/WhyBestSection'));
@@ -21,19 +22,23 @@ export default function Home() {
 
         <ServicesSection />
 
-        <Suspense fallback={<div className="py-20 bg-white" />}>
-          <WhyBestSection />
-        </Suspense>
+        <DeferredMount>
+          <Suspense fallback={<div className="py-20 bg-white" />}>
+            <WhyBestSection />
+          </Suspense>
+        </DeferredMount>
 
-        <div id="reviews">
+        <DeferredMount id="reviews" minHeight="600px" className="bg-slate-900">
           <Suspense fallback={<div className="py-20 bg-slate-900" />}>
             <GoogleReviewsCarousel />
           </Suspense>
-        </div>
+        </DeferredMount>
 
-        <Suspense fallback={<div id="service-area" className="py-20 bg-slate-900" />}>
-          <ServiceAreaSection />
-        </Suspense>
+        <DeferredMount id="service-area" minHeight="500px" className="bg-slate-900">
+          <Suspense fallback={<div className="py-20 bg-slate-900" />}>
+            <ServiceAreaSection />
+          </Suspense>
+        </DeferredMount>
 
         <HomeContactSection />
       </main>
