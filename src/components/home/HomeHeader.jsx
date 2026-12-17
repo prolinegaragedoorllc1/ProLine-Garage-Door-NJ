@@ -34,11 +34,10 @@ export default function HomeHeader() {
 
           <a
             href={`tel:${PHONE}`}
-            aria-label="Call ProLine Garage Door at (201) 503-3118"
-            className="inline-flex items-center gap-1.5 justify-self-end whitespace-nowrap rounded-lg bg-yellow-500 px-2.5 py-2.5 text-[13px] font-bold text-white transition-colors hover:bg-yellow-400 sm:gap-2 sm:px-4 sm:text-sm">
-            <Phone className="h-4 w-4 flex-shrink-0" aria-hidden="true" />
-            <span className="lg:hidden" dir="ltr">(201) 503-3118</span>
-            <span className="hidden lg:inline">Call Now</span>
+            aria-label="Call ProLine Garage Door now"
+            className="inline-flex items-center gap-2 justify-self-end rounded-lg bg-yellow-500 px-3 py-2.5 text-sm font-bold text-white transition-colors hover:bg-yellow-400 sm:px-4">
+            <Phone className="h-4 w-4" aria-hidden="true" />
+            Call Now
           </a>
         </div>
       </div>
