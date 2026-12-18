@@ -200,7 +200,7 @@ export default function GoogleReviewsCarousel() {
               <Star key={i} className="w-5 h-5 fill-yellow-400 text-yellow-400" />
               )}
             </div>
-            <span className="text-white font-bold text-lg">5.0</span>
+            <span className="text-white font-bold text-lg">4.9</span>
             <span className="text-blue-200 text-sm">· Rated on Google</span>
           </div>
           <p className="text-blue-200 text-base">What our customers across  New Jersey say about us</p>

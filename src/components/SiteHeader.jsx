@@ -113,7 +113,7 @@ export default function SiteHeader() {
                 </div>
                 <div className="flex items-center gap-2">
                   <CheckCircle2 className="w-4 h-4 text-yellow-400" />
-                  <span>5/5 Rating on Google</span>
+                  <span>4.9/5 Rating on Google</span>
                 </div>
               </div>
             </div>

@@ -70,10 +70,10 @@ export default function HomeHero() {
           </div>
 
           <div className="mt-3 flex items-center justify-center gap-2">
-            <span className="text-base leading-none tracking-[0.08em] text-yellow-400 sm:text-lg" aria-label="Rated 5 out of 5 stars">
+            <span className="text-base leading-none tracking-[0.08em] text-yellow-400 sm:text-lg" aria-label="Rated 4.9 out of 5 stars">
               ★★★★★
             </span>
-            <span className="text-[15px] font-semibold sm:text-base">5.0 (560+ reviews)</span>
+            <span className="text-[15px] font-semibold sm:text-base">4.9 (560+ reviews)</span>
           </div>
 
           <div className="mx-auto my-7 h-px w-2/3 max-w-sm bg-yellow-400/40" />
