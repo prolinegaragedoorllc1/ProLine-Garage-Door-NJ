@@ -160,6 +160,32 @@
         }
       })();
     </script>
+
+    <!-- Clixtell tracking code — injected after the page load so it never blocks rendering -->
+    <script>
+      (function() {
+        if (window.self !== window.top) return;
+
+        function loadClixtell() {
+          if (window.__clixtellLoaded) return;
+          window.__clixtellLoaded = true;
+          var script = document.createElement('script');
+          var prefix = document.location.protocol;
+          script.async = true;
+          script.type = 'text/javascript';
+          script.src = prefix + '//scripts.clixtell.com/track.js';
+          document.head.appendChild(script);
+        }
+        function afterLoad() {
+          setTimeout(loadClixtell, 900);
+        }
+        if (document.readyState === 'complete') {
+          afterLoad();
+        } else {
+          window.addEventListener('load', afterLoad, { once: true });
+        }
+      })();
+    </script>
   </head>
   <body>
     <!-- Google Tag Manager (noscript) -->
