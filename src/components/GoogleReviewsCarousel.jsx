@@ -82,7 +82,7 @@ function ReviewCard({ review, expanded, onToggle }) {
       <div className="flex items-start justify-between gap-3 mb-4">
         <div className="flex items-center gap-3">
           {review.avatarImg ?
-          <img src={review.avatarImg} alt={review.name} loading="lazy" decoding="async" width="40" height="40" className="w-10 h-10 rounded-full object-cover flex-shrink-0" /> :
+          <img src={review.avatarImg} alt={review.name} className="w-10 h-10 rounded-full object-cover flex-shrink-0" /> :
 
           <div className={`w-10 h-10 rounded-full ${review.color} flex items-center justify-center text-white font-bold text-base flex-shrink-0`}>
               {review.avatar}
@@ -180,7 +180,7 @@ export default function GoogleReviewsCarousel() {
     <section
       className="py-20 relative"
       style={{
-        backgroundImage: 'linear-gradient(rgba(10,20,50,0.82), rgba(10,20,50,0.82)), url(https://media.base44.com/images/public/6940c0d91636ce363ecbf035/ee21b0ac41d001256549d6cef3fc60d3_reviews-bg.webp)',
+        backgroundImage: 'linear-gradient(rgba(10,20,50,0.82), rgba(10,20,50,0.82)), url(https://media.base44.com/images/public/6940c0d91636ce363ecbf035/42ad8fe28_generated_image.png)',
         backgroundSize: 'cover',
         backgroundPosition: 'center',
         contentVisibility: 'auto',
@@ -200,7 +200,7 @@ export default function GoogleReviewsCarousel() {
               <Star key={i} className="w-5 h-5 fill-yellow-400 text-yellow-400" />
               )}
             </div>
-            <span className="text-white font-bold text-lg">4.9</span>
+            <span className="text-white font-bold text-lg">5.0</span>
             <span className="text-blue-200 text-sm">· Rated on Google</span>
           </div>
           <p className="text-blue-200 text-base">What our customers across  New Jersey say about us</p>

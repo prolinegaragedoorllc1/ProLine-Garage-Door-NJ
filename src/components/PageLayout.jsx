@@ -54,7 +54,7 @@ export default function PageLayout({ children }) {
             {/* Logo */}
             <Link to="/" className="flex-shrink-0">
               <img
-                src="https://media.base44.com/images/public/6940c0d91636ce363ecbf035/0aa3b8802cb30d7717579ad62c18688e_logo-400.png"
+                src="https://media.base44.com/images/public/6940c0d91636ce363ecbf035/0f4671081_WebsiteLOGO.png"
                 alt="ProLine Garage Door LLC"
                 className="h-20 md:h-28 w-auto"
               />
@@ -92,7 +92,7 @@ export default function PageLayout({ children }) {
             <div className="flex items-center gap-2 border border-slate-200 rounded-xl px-3 py-2 md:px-6 md:py-3">
               <GoogleLogo />
               <div className="flex flex-col">
-                <span className="text-xs md:text-sm text-slate-500 leading-none mb-1">Rated 4.9/5 Based On</span>
+                <span className="text-xs md:text-sm text-slate-500 leading-none mb-1">Rated 5/5 Based On</span>
                 <div className="flex gap-0.5">
                   {Array.from({ length: 5 }).map((_, i) =>
                     <Star key={i} className="w-3.5 h-3.5 md:w-5 md:h-5 fill-yellow-400 text-yellow-400" />
@@ -109,7 +109,7 @@ export default function PageLayout({ children }) {
                   <Phone className="w-7 h-7 text-white" aria-hidden="true" />
                 </div>
                 <div className="flex flex-col leading-tight">
-                  <span className="text-white text-sm font-semibold">Call Now</span>
+                  <span className="text-white text-sm font-semibold">Call Now - Free Inspection</span>
                   <span className="text-white font-bold text-2xl md:text-3xl" dir="ltr">(201) 503-3118</span>
                 </div>
               </div>
@@ -127,7 +127,7 @@ export default function PageLayout({ children }) {
           <Phone className="w-6 h-6 text-white" aria-hidden="true" />
         </div>
         <div className="flex flex-col leading-tight">
-          <span className="text-white text-sm font-semibold">Call Now</span>
+          <span className="text-white text-sm font-semibold">Call Now - Free Inspection</span>
           <span className="text-white font-bold text-2xl" dir="ltr">(201) 503-3118</span>
         </div>
       </a>
@@ -146,7 +146,7 @@ export default function PageLayout({ children }) {
             </div>
             <div className="flex items-center gap-2">
               <CheckCircle2 className="w-4 h-4 text-yellow-400" />
-              <span>4.9/5 Rating on Google</span>
+              <span>5/5 Rating on Google</span>
             </div>
           </div>
         </div>
