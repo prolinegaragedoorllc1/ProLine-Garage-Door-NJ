@@ -44,7 +44,7 @@ export const articles = [
     slug: 'when-to-replace-vs-repair-garage-door',
     title: 'Repair vs. Replace: When Should You Get a New Garage Door?',
     excerpt: 'Not sure whether to fix your existing door or invest in a new one? This guide walks you through the decision.',
-    image: 'https://media.base44.com/images/public/6940c0d91636ce363ecbf035/42ad8fe28_generated_image.png',
+    image: 'https://base44.app/api/apps/6940c0d91636ce363ecbf035/files/mp/public/6940c0d91636ce363ecbf035/441fe7422703bef5fcbfa3d0a358cd09_new-door-installation.jpg',
     readTime: '6 min read',
     category: 'Installation',
     date: 'January 2026',

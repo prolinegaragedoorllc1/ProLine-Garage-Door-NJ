@@ -180,7 +180,7 @@ export default function GoogleReviewsCarousel() {
     <section
       className="py-20 relative"
       style={{
-        backgroundImage: 'linear-gradient(rgba(10,20,50,0.82), rgba(10,20,50,0.82)), url(https://media.base44.com/images/public/6940c0d91636ce363ecbf035/42ad8fe28_generated_image.png)',
+        backgroundImage: 'linear-gradient(rgba(10,20,50,0.82), rgba(10,20,50,0.82)), url(https://base44.app/api/apps/6940c0d91636ce363ecbf035/files/mp/public/6940c0d91636ce363ecbf035/441fe7422703bef5fcbfa3d0a358cd09_new-door-installation.jpg)',
         backgroundSize: 'cover',
         backgroundPosition: 'center',
         contentVisibility: 'auto',
