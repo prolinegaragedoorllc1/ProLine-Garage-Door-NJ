@@ -20,7 +20,7 @@ export default function WhyBestSection() {
           <div className="w-full lg:w-[44%] flex-shrink-0 lg:self-start">
             <div className="rounded-2xl overflow-hidden shadow-xl">
               <img
-                src="https://base44.app/api/apps/6940c0d91636ce363ecbf035/files/mp/public/6940c0d91636ce363ecbf035/0ab86a58dccb0fe25339115677259f30_proline-tech.png"
+                src="https://base44.app/api/apps/6940c0d91636ce363ecbf035/files/mp/public/6940c0d91636ce363ecbf035/4d7077b84dbfeb567714e4948e0feaa2_proline-tech.jpg"
                 alt="ProLine Garage Door technician installing a new garage door"
                 loading="lazy"
                 decoding="async"
