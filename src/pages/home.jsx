@@ -279,6 +279,7 @@ export default function Home() {
         </div>
       </div>
 
+      <main>
       {/* Hero Section */}
       <section className="relative min-h-[75vh] flex items-center text-white overflow-hidden">
         {/* Real <img> for LCP — browser can measure, prioritize, and report this as LCP element */}
@@ -532,8 +533,7 @@ export default function Home() {
           </div>
         </div>
       </section>
-
-
+      </main>
 
       {/* Footer */}
       <footer className="bg-slate-900 text-white py-16 border-t border-slate-800">
