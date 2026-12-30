@@ -284,7 +284,7 @@ export default function Home() {
       <section className="relative min-h-[75vh] flex items-center text-white overflow-hidden">
         {/* Real <img> for LCP — browser can measure, prioritize, and report this as LCP element */}
         <img
-          src="https://media.base44.com/images/public/6940c0d91636ce363ecbf035/76e9bd3ad_new-background.png"
+          src="https://base44.app/api/apps/6940c0d91636ce363ecbf035/files/mp/public/6940c0d91636ce363ecbf035/8e4d7bc5b9b474246666f49401e3fcc4_new-background.jpg"
           alt=""
           aria-hidden="true"
           fetchpriority="high"
