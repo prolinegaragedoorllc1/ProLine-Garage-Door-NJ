@@ -72,6 +72,8 @@ export default function SpringRepair() {
               <img
                 src="https://media.base44.com/images/public/6940c0d91636ce363ecbf035/b857ec4a0_81hxJg4vvrL.jpg"
                 alt="Garage door spring replacement technician"
+                loading="lazy"
+                decoding="async"
                 className="w-full h-80 object-cover object-center" />
             </div>
           </div>

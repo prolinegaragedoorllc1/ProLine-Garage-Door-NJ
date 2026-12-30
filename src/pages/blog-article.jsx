@@ -194,7 +194,7 @@ export default function BlogArticle() {
 
       {/* Article Hero */}
       <div className="relative h-64 md:h-80 overflow-hidden">
-        <img src={article.image} alt={article.title} className="w-full h-full object-cover" />
+        <img src={article.image} alt={article.title} decoding="async" className="w-full h-full object-cover" />
         <div className="absolute inset-0 bg-gradient-to-t from-slate-900/80 to-slate-900/30" />
         <div className="absolute bottom-0 left-0 right-0 p-6 md:p-10">
           <span className="bg-blue-600 text-white text-xs font-semibold px-3 py-1 rounded-full mb-3 inline-block">
@@ -256,7 +256,7 @@ export default function BlogArticle() {
                   onClick={() => window.scrollTo(0, 0)}
                   className="flex gap-4 group items-center"
                 >
-                  <img src={a.image} alt={a.title} className="w-20 h-16 object-cover rounded-lg flex-shrink-0" />
+                  <img src={a.image} alt={a.title} width="80" height="64" loading="lazy" decoding="async" className="w-20 h-16 object-cover rounded-lg flex-shrink-0" />
                   <div>
                     <span className="text-xs text-blue-600 font-semibold">{a.category}</span>
                     <p className="text-slate-900 font-semibold group-hover:text-blue-600 transition-colors leading-snug">

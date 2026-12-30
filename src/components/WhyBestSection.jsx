@@ -24,6 +24,8 @@ export default function WhyBestSection() {
                 alt="ProLine Garage Door technician installing a new garage door"
                 loading="lazy"
                 decoding="async"
+                width="1024"
+                height="768"
                 className="w-full object-cover object-top"
                 style={{ maxHeight: '500px' }}
               />

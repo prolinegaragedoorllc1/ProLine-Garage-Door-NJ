@@ -72,6 +72,8 @@ export default function CableRepair() {
               <img
                 src="https://media.base44.com/images/public/6940c0d91636ce363ecbf035/23fc1aa64_78159f53-ca6e-4116-9206-730ff48fb87d-8cefdb4c.png"
                 alt="Garage door cable repair technician"
+                loading="lazy"
+                decoding="async"
                 className="w-full h-80 object-cover object-center" />
             </div>
           </div>

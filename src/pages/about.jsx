@@ -52,6 +52,10 @@ export default function About() {
               <img
                 src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?w=800&q=80"
                 alt="ProLine garage door technician at work"
+                width="800"
+                height="600"
+                loading="lazy"
+                decoding="async"
                 className="w-full h-96 object-cover"
               />
             </div>

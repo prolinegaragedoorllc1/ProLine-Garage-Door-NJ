@@ -74,6 +74,8 @@ export default function RollerReplacement() {
               <img
                 src="https://media.base44.com/images/public/6940c0d91636ce363ecbf035/00524cae3_garage-door-roller-pl9nfuha3izcyxmkd84kl0hbeycz5wex54lgseq434.jpg"
                 alt="Garage door roller replacement service"
+                loading="lazy"
+                decoding="async"
                 className="w-full h-80 object-cover object-center" />
             </div>
           </div>

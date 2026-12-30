@@ -15,6 +15,8 @@ export default function PrivacyPolicy() {
               <img 
                 src="https://media.base44.com/images/public/6940c0d91636ce363ecbf035/0f4671081_WebsiteLOGO.png" 
                 alt="ProLine Garage Door LLC" 
+                width="1024"
+                height="768"
                 className="h-12 md:h-16 w-auto"
               />
             </Link>

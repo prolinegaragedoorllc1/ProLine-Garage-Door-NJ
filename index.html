@@ -10,9 +10,15 @@
     <link rel="icon" type="image/png" href="/favicon-32x32.png" />
     <link rel="manifest" href="/manifest.json" />
 
-    <!-- Preload LCP assets -->
+    <!-- Connection hints: warm up image + tag hosts before the first request -->
+    <link rel="preconnect" href="https://media.base44.com" crossorigin />
+    <link rel="preconnect" href="https://base44.app" crossorigin />
+    <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
+    <link rel="dns-prefetch" href="https://cdn.callrail.com" />
+    <link rel="dns-prefetch" href="https://scripts.clixtell.com" />
+
+    <!-- Preload only the LCP hero image -->
     <link rel="preload" as="image" href="https://base44.app/api/apps/6940c0d91636ce363ecbf035/files/mp/public/6940c0d91636ce363ecbf035/8e4d7bc5b9b474246666f49401e3fcc4_new-background.jpg" fetchpriority="high" />
-    <link rel="preload" as="image" href="https://media.base44.com/images/public/6940c0d91636ce363ecbf035/0f4671081_WebsiteLOGO.png" />
 
     <!-- Redirect handler (inline, must run early) -->
     <script>
@@ -103,7 +109,7 @@
       })();
     </script>
     <!-- CallRail call tracking -->
-    <script type="text/javascript" src="//cdn.callrail.com/companies/235432226/79d0c13b9e8b2440af27/12/swap.js"></script>
+    <script type="text/javascript" async src="//cdn.callrail.com/companies/235432226/79d0c13b9e8b2440af27/12/swap.js"></script>
 
     <!-- Clixtell Tracking Code -->
     <script type="text/javascript">

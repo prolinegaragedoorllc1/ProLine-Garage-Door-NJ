@@ -80,6 +80,8 @@ export default function GarageDoorOpeners() {
               <img
                 src="https://media.base44.com/images/public/6940c0d91636ce363ecbf035/20fe26ae2_garage-door-opener.png"
                 alt="Garage door opener installation"
+                loading="lazy"
+                decoding="async"
                 className="w-full h-80 object-cover object-center" />
             </div>
           </div>

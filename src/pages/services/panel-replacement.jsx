@@ -69,6 +69,8 @@ export default function PanelReplacement() {
               <img
                 src="https://media.base44.com/images/public/6940c0d91636ce363ecbf035/a7cb82888_Garage-Door-Panel.jpg"
                 alt="Garage door panel replacement"
+                loading="lazy"
+                decoding="async"
                 className="w-full h-80 object-cover object-center" />
             </div>
           </div>

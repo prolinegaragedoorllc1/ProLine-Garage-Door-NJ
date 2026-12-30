@@ -56,6 +56,8 @@ export default function PageLayout({ children }) {
               <img
                 src="https://media.base44.com/images/public/6940c0d91636ce363ecbf035/0f4671081_WebsiteLOGO.png"
                 alt="ProLine Garage Door LLC"
+                width="1024"
+                height="768"
                 className="h-20 md:h-28 w-auto"
               />
             </Link>
