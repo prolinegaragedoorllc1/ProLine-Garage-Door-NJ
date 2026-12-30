@@ -6,37 +6,37 @@ const projects = [
     title: 'Spring Replacement',
     location: 'Paramus, NJ',
     description: 'Torsion spring snapped — replaced both springs same day.',
-    image: 'https://media.base44.com/images/public/6940c0d91636ce363ecbf035/7864d5cca_generated_image.png',
+    image: 'https://media.base44.com/images/public/6940c0d91636ce363ecbf035/ebf31fe3a727eafff8f7253c5751c246_proj-1.webp',
   },
   {
     title: 'Opener Installation',
     location: 'Fair Lawn, NJ',
     description: 'Belt-drive opener installed — near-silent operation.',
-    image: 'https://media.base44.com/images/public/6940c0d91636ce363ecbf035/d454f09ac_generated_image.png',
+    image: 'https://media.base44.com/images/public/6940c0d91636ce363ecbf035/03e62a55a47aa850c1d688e19f937e54_proj-2.webp',
   },
   {
     title: 'Off-Track Repair',
     location: 'Wayne, NJ',
     description: 'Rollers replaced and door re-aligned within 2 hours.',
-    image: 'https://media.base44.com/images/public/6940c0d91636ce363ecbf035/8f122331d_generated_image.png',
+    image: 'https://media.base44.com/images/public/6940c0d91636ce363ecbf035/030188bcd3f43b19212d48a7f781b657_proj-3.webp',
   },
   {
     title: 'New Door Installation',
     location: 'Bergen County, NJ',
     description: 'Modern steel raised-panel door — curb appeal transformed.',
-    image: 'https://media.base44.com/images/public/6940c0d91636ce363ecbf035/42ad8fe28_generated_image.png',
+    image: 'https://media.base44.com/images/public/6940c0d91636ce363ecbf035/ee21b0ac41d001256549d6cef3fc60d3_reviews-bg.webp',
   },
   {
     title: 'Full Door Tune-Up',
     location: 'Passaic County, NJ',
     description: 'Lubrication, balance check, and hardware tightening.',
-    image: 'https://media.base44.com/images/public/6940c0d91636ce363ecbf035/55372ee69_generated_image.png',
+    image: 'https://media.base44.com/images/public/6940c0d91636ce363ecbf035/3d28535191e5666bcbc405dea62fb6bf_proj-4.webp',
   },
   {
     title: 'Weatherseal Replacement',
     location: 'Morris County, NJ',
     description: 'Bottom seal replaced — door now fully weatherproofed.',
-    image: 'https://media.base44.com/images/public/6940c0d91636ce363ecbf035/0d4cbef2c_generated_image.png',
+    image: 'https://media.base44.com/images/public/6940c0d91636ce363ecbf035/148ed1afb0399344f3ded1073cc8f147_proj-5.webp',
   },
 ];
 

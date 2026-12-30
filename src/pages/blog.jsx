@@ -8,7 +8,7 @@ export const articles = [
     slug: 'how-to-tell-if-garage-door-spring-is-broken',
     title: 'How to Tell If Your Garage Door Spring Is Broken',
     excerpt: 'A broken spring is the #1 reason garage doors stop working. Learn the warning signs before it becomes an emergency.',
-    image: 'https://media.base44.com/images/public/6940c0d91636ce363ecbf035/7864d5cca_generated_image.png',
+    image: 'https://media.base44.com/images/public/6940c0d91636ce363ecbf035/ebf31fe3a727eafff8f7253c5751c246_proj-1.webp',
     readTime: '4 min read',
     category: 'Spring Repair',
     date: 'March 2026',
@@ -17,7 +17,7 @@ export const articles = [
     slug: 'garage-door-maintenance-checklist',
     title: 'Annual Garage Door Maintenance Checklist for NJ Homeowners',
     excerpt: 'Keep your garage door running smoothly year-round with this simple maintenance routine any homeowner can follow.',
-    image: 'https://media.base44.com/images/public/6940c0d91636ce363ecbf035/55372ee69_generated_image.png',
+    image: 'https://media.base44.com/images/public/6940c0d91636ce363ecbf035/3d28535191e5666bcbc405dea62fb6bf_proj-4.webp',
     readTime: '5 min read',
     category: 'Maintenance',
     date: 'March 2026',
@@ -26,7 +26,7 @@ export const articles = [
     slug: 'why-is-my-garage-door-so-loud',
     title: 'Why Is My Garage Door So Loud? (And How to Fix It)',
     excerpt: 'Grinding, squeaking, or banging? Learn what each noise means and which ones need immediate professional attention.',
-    image: 'https://media.base44.com/images/public/6940c0d91636ce363ecbf035/d454f09ac_generated_image.png',
+    image: 'https://media.base44.com/images/public/6940c0d91636ce363ecbf035/03e62a55a47aa850c1d688e19f937e54_proj-2.webp',
     readTime: '4 min read',
     category: 'Noise & Performance',
     date: 'February 2026',
@@ -35,7 +35,7 @@ export const articles = [
     slug: 'garage-door-off-track-what-to-do',
     title: 'Garage Door Off Track? Here\'s What to Do (And What NOT to Do)',
     excerpt: 'An off-track garage door is dangerous. Find out what causes it, when you can fix it yourself, and when to call a pro.',
-    image: 'https://media.base44.com/images/public/6940c0d91636ce363ecbf035/8f122331d_generated_image.png',
+    image: 'https://media.base44.com/images/public/6940c0d91636ce363ecbf035/030188bcd3f43b19212d48a7f781b657_proj-3.webp',
     readTime: '5 min read',
     category: 'Emergency Repairs',
     date: 'February 2026',
@@ -44,7 +44,7 @@ export const articles = [
     slug: 'when-to-replace-vs-repair-garage-door',
     title: 'Repair vs. Replace: When Should You Get a New Garage Door?',
     excerpt: 'Not sure whether to fix your existing door or invest in a new one? This guide walks you through the decision.',
-    image: 'https://media.base44.com/images/public/6940c0d91636ce363ecbf035/42ad8fe28_generated_image.png',
+    image: 'https://media.base44.com/images/public/6940c0d91636ce363ecbf035/ee21b0ac41d001256549d6cef3fc60d3_reviews-bg.webp',
     readTime: '6 min read',
     category: 'Installation',
     date: 'January 2026',
@@ -53,7 +53,7 @@ export const articles = [
     slug: 'garage-door-opener-repair-guide',
     title: 'Garage Door Opener Not Working? Troubleshooting Guide',
     excerpt: 'Before calling a technician, walk through these common opener issues and their solutions — from remote problems to motor failure.',
-    image: 'https://media.base44.com/images/public/6940c0d91636ce363ecbf035/d454f09ac_generated_image.png',
+    image: 'https://media.base44.com/images/public/6940c0d91636ce363ecbf035/03e62a55a47aa850c1d688e19f937e54_proj-2.webp',
     readTime: '5 min read',
     category: 'Opener Repair',
     date: 'January 2026',
@@ -89,6 +89,10 @@ export default function Blog() {
                   <img
                     src={article.image}
                     alt={article.title}
+                    loading="lazy"
+                    decoding="async"
+                    width="800"
+                    height="800"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   />
                   <div className="absolute top-3 left-3">

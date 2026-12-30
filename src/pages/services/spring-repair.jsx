@@ -46,7 +46,7 @@ export default function SpringRepair() {
       <ServiceHero
         title="Garage Door Spring Repair & Replacement"
         subtitle="Broken torsion or extension spring? We stock common sizes and can often fix it the same day — safely and affordably."
-        backgroundImage="https://media.base44.com/images/public/6940c0d91636ce363ecbf035/d931dcfc4_garage-door-spring-madison-huntsville-alabama-overhead-door-company-.jpg"
+        backgroundImage="https://media.base44.com/images/public/6940c0d91636ce363ecbf035/013ad365e6372b95a6b14475ce24cb86_hero-spring.webp"
         heroFeatures={heroFeatures}
       />
 
@@ -70,8 +70,12 @@ export default function SpringRepair() {
             </div>
             <div className="rounded-2xl overflow-hidden shadow-xl">
               <img
-                src="https://media.base44.com/images/public/6940c0d91636ce363ecbf035/b857ec4a0_81hxJg4vvrL.jpg"
+                src="https://media.base44.com/images/public/6940c0d91636ce363ecbf035/60873316b4fbf15170772929fff30787_page-spring-img.webp"
                 alt="Garage door spring replacement technician"
+                loading="lazy"
+                decoding="async"
+                width="800"
+                height="946"
                 className="w-full h-80 object-cover object-center" />
             </div>
           </div>

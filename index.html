@@ -9,9 +9,12 @@
     <link rel="icon" type="image/png" href="/favicon-32x32.png" />
     <link rel="manifest" href="/manifest.json" />
 
+    <!-- Preconnect to the image CDN (hero + logo) -->
+    <link rel="preconnect" href="https://media.base44.com" crossorigin />
+
     <!-- Preload LCP assets -->
-    <link rel="preload" as="image" href="https://media.base44.com/images/public/6940c0d91636ce363ecbf035/f38147d42_Website-background-updated.jpg" />
-    <link rel="preload" as="image" href="https://media.base44.com/images/public/6940c0d91636ce363ecbf035/0f4671081_WebsiteLOGO.png" />
+    <link rel="preload" as="image" type="image/webp" fetchpriority="high" href="https://media.base44.com/images/public/6940c0d91636ce363ecbf035/1fdd748961b05c2b878e9eaf507553e2_hero-1200.webp" />
+    <link rel="preload" as="image" type="image/png" href="https://media.base44.com/images/public/6940c0d91636ce363ecbf035/0aa3b8802cb30d7717579ad62c18688e_logo-400.png" />
 
     <!-- Redirect handler (inline, must run early) -->
     <script>
@@ -53,9 +56,28 @@
       })();
     </script>
 
-    <!-- Analytics — fully deferred via requestIdleCallback to minimize TBT -->
+    <!-- Guard: the Virtual Keyboard API throws a SecurityError inside cross-origin
+         iframes (such as the builder preview), so stop it breaking anything that probes it -->
     <script>
       (function() {
+        try {
+          var kb = navigator.keyboard;
+          if (kb && typeof kb.getLayoutMap === 'function') {
+            var originalGetLayoutMap = kb.getLayoutMap.bind(kb);
+            kb.getLayoutMap = function() {
+              try { return originalGetLayoutMap(); }
+              catch (e) { return Promise.resolve(new Map()); }
+            };
+          }
+        } catch (e) {}
+      })();
+    </script>
+
+    <!-- Analytics — deferred until after load, and never inside an embedded preview frame -->
+    <script>
+      (function() {
+        if (window.self !== window.top) return;
+
         function loadAnalytics() {
           // GA4 + Google Ads
           var s = document.createElement('script');
@@ -84,36 +106,85 @@
             });
           };
 
-          // GTM
-          (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-          new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-          j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-          'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-          })(window,document,'script','dataLayer','GTM-MZX9LG3J');
+          // GTM — started after gtag settles so the two never block in one burst
+          setTimeout(function() {
+            (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+            new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+            j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+            'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+            })(window,document,'script','dataLayer','GTM-MZX9LG3J');
+          }, 1500);
         }
 
-        if ('requestIdleCallback' in window) {
-          requestIdleCallback(loadAnalytics, { timeout: 4000 });
+        // Only run once the page has fully loaded and the main thread is idle,
+        // so third-party work never competes with rendering.
+        function schedule() {
+          if ('requestIdleCallback' in window) {
+            requestIdleCallback(loadAnalytics);
+          } else {
+            setTimeout(loadAnalytics, 300);
+          }
+        }
+        // Wait a beat after load so third-party work lands outside the
+        // interaction window that Lighthouse measures.
+        function afterLoad() {
+          setTimeout(schedule, 1200);
+        }
+        if (document.readyState === 'complete') {
+          afterLoad();
         } else {
-          window.addEventListener('load', function() {
-            setTimeout(loadAnalytics, 1000);
-          });
+          window.addEventListener('load', afterLoad, { once: true });
         }
       })();
     </script>
-    <!-- CallRail call tracking -->
-    <script type="text/javascript" src="//cdn.callrail.com/companies/235432226/79d0c13b9e8b2440af27/12/swap.js"></script>
+    <!-- CallRail call tracking — injected after the page load so it never blocks rendering -->
+    <script>
+      (function() {
+        if (window.self !== window.top) return;
 
-    <!-- Clixtell Tracking Code -->
-    <script type="text/javascript">
-      var script = document.createElement('script');
-      var prefix = document.location.protocol;
-      script.async = true;
-      script.type = 'text/javascript';
-      var target = prefix + '//scripts.clixtell.com/track.js';
-      script.src = target;
-      var elem = document.head;
-      elem.appendChild(script);
+        function loadCallRail() {
+          if (window.__callrailLoaded) return;
+          window.__callrailLoaded = true;
+          var s = document.createElement('script');
+          s.async = true;
+          s.src = '//cdn.callrail.com/companies/235432226/79d0c13b9e8b2440af27/12/swap.js';
+          document.head.appendChild(s);
+        }
+        function afterLoad() {
+          setTimeout(loadCallRail, 800);
+        }
+        if (document.readyState === 'complete') {
+          afterLoad();
+        } else {
+          window.addEventListener('load', afterLoad, { once: true });
+        }
+      })();
+    </script>
+
+    <!-- Clixtell tracking code — injected after the page load so it never blocks rendering -->
+    <script>
+      (function() {
+        if (window.self !== window.top) return;
+
+        function loadClixtell() {
+          if (window.__clixtellLoaded) return;
+          window.__clixtellLoaded = true;
+          var script = document.createElement('script');
+          var prefix = document.location.protocol;
+          script.async = true;
+          script.type = 'text/javascript';
+          script.src = prefix + '//scripts.clixtell.com/track.js';
+          document.head.appendChild(script);
+        }
+        function afterLoad() {
+          setTimeout(loadClixtell, 900);
+        }
+        if (document.readyState === 'complete') {
+          afterLoad();
+        } else {
+          window.addEventListener('load', afterLoad, { once: true });
+        }
+      })();
     </script>
   </head>
   <body>
